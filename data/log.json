@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-01T17:00:25+00:00",
+    "player": "Nikita Kucherov",
+    "team": "Tampa Bay",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 5"
+  },
+  {
+    "ts": "2026-12-01T17:00:25+00:00",
+    "player": "Brandon Hagel",
+    "team": "Tampa Bay",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 5"
+  },
+  {
+    "ts": "2026-12-01T17:00:25+00:00",
+    "player": "Erik Cernak",
+    "team": "Tampa Bay",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 7"
+  },
+  {
+    "ts": "2026-12-01T17:00:25+00:00",
+    "player": "Victor Hedman",
+    "team": "Tampa Bay",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 5"
+  },
+  {
+    "ts": "2026-12-01T17:00:25+00:00",
+    "player": "Rasmus Sandin",
+    "team": "Washington",
+    "from": "IR. Expected to be out until at least Dec 1",
+    "to": "IR. Expected to be out until at least Dec 3"
+  },
+  {
     "ts": "2026-12-01T16:05:18+00:00",
     "player": "Leo Carlsson",
     "team": "Anaheim",
@@ -6962,41 +6997,6 @@
     "player": "Filip Chytil",
     "team": "Vancouver",
     "from": "IR. Expected to be out until at least Nov 13",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-14T01:31:58+00:00",
-    "player": "Simon Edvinsson",
-    "team": "Detroit",
-    "from": "IR. Expected to be out until at least Nov 28",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-14T01:31:58+00:00",
-    "player": "Ryan Ellis",
-    "team": "Chicago",
-    "from": "IR. Expected to be out until at least Jul 1",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-14T01:31:58+00:00",
-    "player": "Jakub Dvorak",
-    "team": "Los Angeles",
-    "from": "IR. Expected to be out until at least Nov 28",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-14T01:31:58+00:00",
-    "player": "Lucas Condotta",
-    "team": "Montreal",
-    "from": "IR. Expected to be out until at least Nov 30",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-14T01:31:58+00:00",
-    "player": "Bryce Pickford",
-    "team": "Montreal",
-    "from": "IR. Expected to be out until at least Nov 30",
     "to": "Cleared"
   }
 ]
