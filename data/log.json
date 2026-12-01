@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-01T23:00:25+00:00",
+    "player": "Elias Lindholm",
+    "team": "Boston",
+    "from": "IR. Expected to be out until at least Jan 1",
+    "to": "IR. Expected to be out until at least Apr 1"
+  },
+  {
+    "ts": "2026-12-01T23:00:25+00:00",
+    "player": "Rasmus Sandin",
+    "team": "Washington",
+    "from": "IR. Expected to be out until at least Dec 3",
+    "to": "IR. Expected to be out until at least Dec 5"
+  },
+  {
+    "ts": "2026-12-01T23:00:25+00:00",
+    "player": "Roope Hintz",
+    "team": "Dallas",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-01T20:00:35+00:00",
     "player": "Roger McQueen",
     "team": "Anaheim",
@@ -6977,26 +6998,5 @@
     "team": "San Jose",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 1"
-  },
-  {
-    "ts": "2026-11-14T18:22:24+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 1"
-  },
-  {
-    "ts": "2026-11-14T18:22:24+00:00",
-    "player": "Logan Couture",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-11-14T18:22:24+00:00",
-    "player": "Jacob Melanson",
-    "team": "Seattle",
-    "from": "IR. Expected to be out until at least Nov 14",
-    "to": "IR. Expected to be out until at least Nov 19"
   }
 ]
