@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-02T03:15:42+00:00",
+    "player": "Casey Mittelstadt",
+    "team": "Boston",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-02T03:15:42+00:00",
+    "player": "Mark Stone",
+    "team": "Vegas",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 3"
+  },
+  {
     "ts": "2026-12-02T02:00:25+00:00",
     "player": "Zeev Buium",
     "team": "Vancouver",
@@ -6982,20 +6996,6 @@
     "ts": "2026-11-14T18:22:24+00:00",
     "player": "Bryce Pickford",
     "team": "Montreal",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 30"
-  },
-  {
-    "ts": "2026-11-14T18:22:24+00:00",
-    "player": "Jonathan Marchessault",
-    "team": "Nashville",
-    "from": "Expected to be out until at least Nov 15",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-14T18:22:24+00:00",
-    "player": "Aidan Thompson",
-    "team": "N.Y. Rangers",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Nov 30"
   }
