@@ -1,5 +1,82 @@
 [
   {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "MacKenzie Blackwood",
+    "team": "Colorado",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Fedor Svechkov",
+    "team": "Colorado",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 5"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "William Wallinder",
+    "team": "Detroit",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 5"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Mason Appleton",
+    "team": "Detroit",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 5"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Jesper Bratt",
+    "team": "New Jersey",
+    "from": "Expected to be out until at least Dec 5",
+    "to": "Expected to be out until at least Dec 9"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Kiefer Sherwood",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Dec 3",
+    "to": "IR. Expected to be out until at least Dec 4"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Elias Pettersson",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Dec 4",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Zeev Buium",
+    "team": "Vancouver",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 12"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Filip Chytil",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Dec 5",
+    "to": "IR. Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Tyler Bertuzzi",
+    "team": "Chicago",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-03T20:00:28+00:00",
+    "player": "Quinn Hughes",
+    "team": "Minnesota",
+    "from": "IR. Expected to be out until at least Dec 3",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-03T17:00:28+00:00",
     "player": "Andrei Svechnikov",
     "team": "Carolina",
@@ -6921,82 +6998,5 @@
     "team": "Vancouver",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Nov 29"
-  },
-  {
-    "ts": "2026-11-16T19:44:20+00:00",
-    "player": "Elias Salomonsson",
-    "team": "Winnipeg",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 17"
-  },
-  {
-    "ts": "2026-11-16T19:44:20+00:00",
-    "player": "Dante Fabbro",
-    "team": "Columbus",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-16T19:44:20+00:00",
-    "player": "B. Horvat",
-    "team": "N.Y. Islanders",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-16T19:44:20+00:00",
-    "player": "Isaac Howard",
-    "team": "Edmonton",
-    "from": "IR. Expected to be out until at least Nov 17",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-16T19:44:20+00:00",
-    "player": "Tyler Bertuzzi",
-    "team": "Chicago",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-16T19:44:20+00:00",
-    "player": "Philip Broberg",
-    "team": "St. Louis",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-16T19:44:20+00:00",
-    "player": "Jake Neighbours",
-    "team": "St. Louis",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-16T06:56:48+00:00",
-    "player": "Tyler Myers",
-    "team": "Dallas",
-    "from": "Available",
-    "to": "Expected to be out until at least Nov 17"
-  },
-  {
-    "ts": "2026-11-16T06:56:48+00:00",
-    "player": "Ryan Nugent-Hopkins",
-    "team": "Edmonton",
-    "from": "Cleared",
-    "to": "Expected to be out until at least Nov 17"
-  },
-  {
-    "ts": "2026-11-16T06:56:48+00:00",
-    "player": "Jonathan Marchessault",
-    "team": "Nashville",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 17"
-  },
-  {
-    "ts": "2026-11-16T06:56:48+00:00",
-    "player": "Kiefer Sherwood",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "Day-to-Day"
   }
 ]
