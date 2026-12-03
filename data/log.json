@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-03T05:00:26+00:00",
+    "player": "Connor Dewar",
+    "team": "Pittsburgh",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-03T05:00:26+00:00",
+    "player": "Sam O'Reilly",
+    "team": "Tampa Bay",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
     "ts": "2026-12-03T02:49:42+00:00",
     "player": "Patrick Kane",
     "team": "Chicago",
@@ -6982,20 +6996,6 @@
     "ts": "2026-11-15T16:29:00+00:00",
     "player": "Sean Monahan",
     "team": "Columbus",
-    "from": "Expected to be out until at least Nov 17",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-15T16:29:00+00:00",
-    "player": "Erik Gustafsson",
-    "team": "Los Angeles",
-    "from": "Expected to be out until at least Nov 17",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-15T16:29:00+00:00",
-    "player": "Artemi Panarin",
-    "team": "Los Angeles",
     "from": "Expected to be out until at least Nov 17",
     "to": "Day-to-Day"
   }
