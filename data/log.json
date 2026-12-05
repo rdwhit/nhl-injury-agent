@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-05T05:00:22+00:00",
+    "player": "Roger McQueen",
+    "team": "Anaheim",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 6"
+  },
+  {
+    "ts": "2026-12-05T05:00:22+00:00",
+    "player": "Mattias Samuelsson",
+    "team": "Buffalo",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Jan 4"
+  },
+  {
+    "ts": "2026-12-05T05:00:22+00:00",
+    "player": "Kevin Korchinski",
+    "team": "Chicago",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 8"
+  },
+  {
+    "ts": "2026-12-05T05:00:22+00:00",
+    "player": "Mason Appleton",
+    "team": "Detroit",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Dec 9"
+  },
+  {
+    "ts": "2026-12-05T05:00:22+00:00",
+    "player": "Elias Pettersson",
+    "team": "Vancouver",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Dec 7"
+  },
+  {
     "ts": "2026-12-05T02:00:24+00:00",
     "player": "Mattias Samuelsson",
     "team": "Buffalo",
@@ -6962,41 +6997,6 @@
     "player": "Tyler Myers",
     "team": "Dallas",
     "from": "Expected to be out until at least Nov 19",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-18T20:46:05+00:00",
-    "player": "William Wallinder",
-    "team": "Detroit",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-18T20:46:05+00:00",
-    "player": "Albert Johansson",
-    "team": "Detroit",
-    "from": "IR. Expected to be out until at least Nov 18",
-    "to": "IR. Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-18T20:46:05+00:00",
-    "player": "Ryan Nugent-Hopkins",
-    "team": "Edmonton",
-    "from": "Expected to be out until at least Nov 19",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-18T20:46:05+00:00",
-    "player": "Artemi Panarin",
-    "team": "Los Angeles",
-    "from": "Expected to be out until at least Nov 19",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-18T20:46:05+00:00",
-    "player": "Jonas Siegenthaler",
-    "team": "New Jersey",
-    "from": "Cleared",
     "to": "Day-to-Day"
   }
 ]
