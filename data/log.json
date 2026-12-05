@@ -1,5 +1,131 @@
 [
   {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Roger McQueen",
+    "team": "Anaheim",
+    "from": "Expected to be out until at least Dec 6",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Nikolaj Ehlers",
+    "team": "Carolina",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 8"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Andrei Svechnikov",
+    "team": "Carolina",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 8"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Simon Edvinsson",
+    "team": "Detroit",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 5"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Zach Hyman",
+    "team": "Edmonton",
+    "from": "Expected to be out until at least Dec 12",
+    "to": "IR. Expected to be out until at least Dec 12"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Jakub Dvorak",
+    "team": "Los Angeles",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 30"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Ryan Pulock",
+    "team": "N.Y. Islanders",
+    "from": "Expected to be out until at least Dec 7",
+    "to": "Expected to be out until at least Dec 10"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Kyle Keyser",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 29"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Quentin Musty",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jan 1"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Pavel Buchnevich",
+    "team": "St. Louis",
+    "from": "Expected to be out until at least Dec 6",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Brandon Hagel",
+    "team": "Tampa Bay",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Dec 7"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "William Villeneuve",
+    "team": "Toronto",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 30"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Cade Webber",
+    "team": "Toronto",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 30"
+  },
+  {
+    "ts": "2026-12-05T17:00:23+00:00",
+    "player": "Conor Garland",
+    "team": "Columbus",
+    "from": "IR. Expected to be out until at least Dec 5",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-05T08:00:34+00:00",
     "player": "Simon Edvinsson",
     "team": "Detroit",
@@ -6872,131 +6998,5 @@
     "team": "Tampa Bay",
     "from": "Day-to-Day",
     "to": "IR. Expected to be out until at least Nov 25"
-  },
-  {
-    "ts": "2026-11-19T20:51:55+00:00",
-    "player": "Colton Sissons",
-    "team": "Toronto",
-    "from": "IR. Expected to be out until at least Nov 19",
-    "to": "IR. Expected to be out until at least Nov 27"
-  },
-  {
-    "ts": "2026-11-19T20:51:55+00:00",
-    "player": "Artem Duda",
-    "team": "Utah",
-    "from": "Expected to be out until at least Nov 21",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-19T20:51:55+00:00",
-    "player": "Guillaume Brisebois",
-    "team": "Vancouver",
-    "from": "IR. Expected to be out until at least Nov 19",
-    "to": "IR. Expected to be out until at least Nov 22"
-  },
-  {
-    "ts": "2026-11-19T20:51:55+00:00",
-    "player": "Dylan DeMelo",
-    "team": "Winnipeg",
-    "from": "IR. Expected to be out until at least Nov 21",
-    "to": "IR. Expected to be out until at least Dec 26"
-  },
-  {
-    "ts": "2026-11-19T20:51:55+00:00",
-    "player": "Isak Rosen",
-    "team": "Winnipeg",
-    "from": "IR. Expected to be out until at least Nov 19",
-    "to": "IR. Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-19T20:51:55+00:00",
-    "player": "Beckett Sennecke",
-    "team": "Anaheim",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-19T11:56:59+00:00",
-    "player": "Gavin Brindley",
-    "team": "Colorado",
-    "from": "Available",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-19T11:56:59+00:00",
-    "player": "Zack Bolduc",
-    "team": "Montreal",
-    "from": "Available",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-19T11:56:59+00:00",
-    "player": "Artem Duda",
-    "team": "Utah",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-19T11:56:59+00:00",
-    "player": "Scott Wedgewood",
-    "team": "Colorado",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-19T02:41:32+00:00",
-    "player": "James Hagens",
-    "team": "Boston",
-    "from": "IR. Expected to be out until at least Nov 21",
-    "to": "IR. Expected to be out until at least Nov 25"
-  },
-  {
-    "ts": "2026-11-19T02:41:32+00:00",
-    "player": "Matt Grzelcyk",
-    "team": "Buffalo",
-    "from": "IR. Expected to be out until at least Nov 22",
-    "to": "IR. Expected to be out until at least Dec 1"
-  },
-  {
-    "ts": "2026-11-19T02:41:32+00:00",
-    "player": "Tyler Myers",
-    "team": "Dallas",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-19T02:41:32+00:00",
-    "player": "Alec Regula",
-    "team": "Edmonton",
-    "from": "IR. Expected to be out until at least Nov 21",
-    "to": "IR. Expected to be out until at least Dec 1"
-  },
-  {
-    "ts": "2026-11-19T02:41:32+00:00",
-    "player": "Sam Montembeault",
-    "team": "Montreal",
-    "from": "IR. Expected to be out until at least Nov 21",
-    "to": "IR. Expected to be out until at least Nov 23"
-  },
-  {
-    "ts": "2026-11-19T02:41:32+00:00",
-    "player": "Ivan Demidov",
-    "team": "Montreal",
-    "from": "IR. Expected to be out until at least Nov 21",
-    "to": "IR. Expected to be out until at least Nov 25"
-  },
-  {
-    "ts": "2026-11-19T02:41:32+00:00",
-    "player": "William Trudeau",
-    "team": "Nashville",
-    "from": "IR. Expected to be out until at least Nov 21",
-    "to": "IR. Expected to be out until at least Nov 25"
-  },
-  {
-    "ts": "2026-11-19T02:41:32+00:00",
-    "player": "Alberts Smits",
-    "team": "N.Y. Rangers",
-    "from": "IR. Expected to be out until at least Nov 22",
-    "to": "IR. Expected to be out until at least Dec 3"
   }
 ]
