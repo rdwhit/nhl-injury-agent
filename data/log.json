@@ -1,5 +1,61 @@
 [
   {
+    "ts": "2026-12-05T23:00:24+00:00",
+    "player": "Mattias Samuelsson",
+    "team": "Buffalo",
+    "from": "Expected to be out until at least Jan 4",
+    "to": "IR. Expected to be out until at least Jan 4"
+  },
+  {
+    "ts": "2026-12-05T23:00:24+00:00",
+    "player": "Brennan Othmann",
+    "team": "Calgary",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 8"
+  },
+  {
+    "ts": "2026-12-05T23:00:24+00:00",
+    "player": "MacKenzie Blackwood",
+    "team": "Colorado",
+    "from": "Cleared",
+    "to": "Expected to be out until at least Dec 14"
+  },
+  {
+    "ts": "2026-12-05T23:00:24+00:00",
+    "player": "Pavel Dorofeyev",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Dec 8",
+    "to": "IR. Expected to be out until at least Dec 15"
+  },
+  {
+    "ts": "2026-12-05T23:00:24+00:00",
+    "player": "Dan Vladar",
+    "team": "Philadelphia",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 8"
+  },
+  {
+    "ts": "2026-12-05T23:00:24+00:00",
+    "player": "Kailer Yamamoto",
+    "team": "Utah",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 10"
+  },
+  {
+    "ts": "2026-12-05T23:00:24+00:00",
+    "player": "Isak Rosen",
+    "team": "Winnipeg",
+    "from": "IR. Expected to be out until at least Dec 5",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-05T23:00:24+00:00",
+    "player": "Martin Necas",
+    "team": "Colorado",
+    "from": "Expected to be out until at least Dec 8",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-05T20:00:30+00:00",
     "player": "Sam Montembeault",
     "team": "Detroit",
@@ -6942,61 +6998,5 @@
     "team": "Montreal",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Nov 30"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Lucas Condotta",
-    "team": "Montreal",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 30"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Logan Stanley",
-    "team": "N.Y. Islanders",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Aidan Thompson",
-    "team": "N.Y. Rangers",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 30"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Hayden Hodgson",
-    "team": "Ottawa",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Nick Cousins",
-    "team": "Ottawa",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Nicholas Robertson",
-    "team": "Pittsburgh",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Quentin Musty",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jan 1"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 1"
   }
 ]
