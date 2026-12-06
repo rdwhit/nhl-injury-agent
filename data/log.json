@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-06T00:22:20+00:00",
+    "player": "Fedor Svechkov",
+    "team": "Colorado",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 7"
+  },
+  {
+    "ts": "2026-12-06T00:22:20+00:00",
+    "player": "Brett Pesce",
+    "team": "New Jersey",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-06T00:22:20+00:00",
+    "player": "Adam Fox",
+    "team": "N.Y. Rangers",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 7"
+  },
+  {
+    "ts": "2026-12-06T00:22:20+00:00",
+    "player": "Dan Vladar",
+    "team": "Philadelphia",
+    "from": "IR. Expected to be out until at least Dec 8",
+    "to": "IR. Expected to be out until at least Dec 14"
+  },
+  {
+    "ts": "2026-12-06T00:22:20+00:00",
+    "player": "Gavin McKenna",
+    "team": "Toronto",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 9"
+  },
+  {
+    "ts": "2026-12-06T00:22:20+00:00",
+    "player": "Nic Dowd",
+    "team": "Vegas",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 8"
+  },
+  {
     "ts": "2026-12-05T23:00:24+00:00",
     "player": "Mattias Samuelsson",
     "team": "Buffalo",
@@ -6956,47 +6998,5 @@
     "team": "Chicago",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Gavin Brindley",
-    "team": "Colorado",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 25"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Cale Makar",
-    "team": "Colorado",
-    "from": "Expected to be out until at least Nov 28",
-    "to": "IR. Expected to be out until at least Nov 28"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Simon Edvinsson",
-    "team": "Detroit",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 28"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Ryan Nugent-Hopkins",
-    "team": "Edmonton",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 21"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Jakub Dvorak",
-    "team": "Los Angeles",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 28"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Bryce Pickford",
-    "team": "Montreal",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 30"
   }
 ]
