@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-06T02:00:30+00:00",
+    "player": "Yakov Trenin",
+    "team": "Minnesota",
+    "from": "Cleared",
+    "to": "Expected to be out until at least Dec 8"
+  },
+  {
+    "ts": "2026-12-06T02:00:30+00:00",
+    "player": "Pavel Dorofeyev",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Dec 15",
+    "to": "IR. Expected to be out until at least Dec 27"
+  },
+  {
+    "ts": "2026-12-06T02:00:30+00:00",
+    "player": "Warren Foegele",
+    "team": "Ottawa",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
     "ts": "2026-12-06T00:22:20+00:00",
     "player": "Fedor Svechkov",
     "team": "Colorado",
@@ -6977,26 +6998,5 @@
     "team": "Vancouver",
     "from": "IR. Expected to be out until at least Nov 29",
     "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-20T11:58:02+00:00",
-    "player": "Elias Salomonsson",
-    "team": "Winnipeg",
-    "from": "IR. Expected to be out until at least Nov 21",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-20T11:58:02+00:00",
-    "player": "Niklas Kokko",
-    "team": "Seattle",
-    "from": "IR. Expected to be out until at least Nov 21",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-20T02:27:38+00:00",
-    "player": "Ryan Ellis",
-    "team": "Chicago",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
   }
 ]
