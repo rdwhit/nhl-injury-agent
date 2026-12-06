@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-06T20:00:23+00:00",
+    "player": "Hendrix Lapierre",
+    "team": "Pittsburgh",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 8"
+  },
+  {
     "ts": "2026-12-06T18:02:58+00:00",
     "player": "Ryan Greene",
     "team": "Chicago",
@@ -6991,12 +6998,5 @@
     "team": "Toronto",
     "from": "IR. Expected to be out until at least Nov 27",
     "to": "IR. Expected to be out until at least Nov 23"
-  },
-  {
-    "ts": "2026-11-21T19:35:46+00:00",
-    "player": "Cade Webber",
-    "team": "Toronto",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 27"
   }
 ]
