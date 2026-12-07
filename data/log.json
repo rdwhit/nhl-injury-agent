@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-07T00:28:09+00:00",
+    "player": "Zack Bolduc",
+    "team": "Montreal",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 14"
+  },
+  {
+    "ts": "2026-12-07T00:28:09+00:00",
+    "player": "Ivan Demidov",
+    "team": "Montreal",
+    "from": "Cleared",
+    "to": "Expected to be out until at least Dec 8"
+  },
+  {
+    "ts": "2026-12-07T00:28:09+00:00",
+    "player": "Warren Foegele",
+    "team": "Ottawa",
+    "from": "Expected to be out until at least Dec 12",
+    "to": "Expected to be out until at least Jan 18"
+  },
+  {
     "ts": "2026-12-06T23:00:26+00:00",
     "player": "Nino Niederreiter",
     "team": "Nashville",
@@ -6977,26 +6998,5 @@
     "team": "Los Angeles",
     "from": "Day-to-Day",
     "to": "Expected to be out until at least Nov 23"
-  },
-  {
-    "ts": "2026-11-21T19:35:46+00:00",
-    "player": "Jakub Dvorak",
-    "team": "Los Angeles",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 28"
-  },
-  {
-    "ts": "2026-11-21T19:35:46+00:00",
-    "player": "Quinn Hughes",
-    "team": "Minnesota",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Nov 25"
-  },
-  {
-    "ts": "2026-11-21T19:35:46+00:00",
-    "player": "Bryce Pickford",
-    "team": "Montreal",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Nov 30"
   }
 ]
