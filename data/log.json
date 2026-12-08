@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-08T23:40:33+00:00",
+    "player": "Nikolaj Ehlers",
+    "team": "Carolina",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 11"
+  },
+  {
+    "ts": "2026-12-08T23:40:33+00:00",
+    "player": "Amadeus Lombardi",
+    "team": "New Jersey",
+    "from": "Expected to be out until at least Dec 12",
+    "to": "IR. Expected to be out until at least Dec 12"
+  },
+  {
+    "ts": "2026-12-08T23:40:33+00:00",
+    "player": "Brett Pesce",
+    "team": "New Jersey",
+    "from": "Expected to be out until at least Jan 12",
+    "to": "IR. Expected to be out until at least Jan 12"
+  },
+  {
     "ts": "2026-12-08T23:00:27+00:00",
     "player": "Mika Zibanejad",
     "team": "N.Y. Rangers",
@@ -6975,27 +6996,6 @@
     "ts": "2026-11-25T19:29:15+00:00",
     "player": "Aleksander Barkov",
     "team": "Florida",
-    "from": "IR. Expected to be out until at least Nov 25",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-25T19:29:15+00:00",
-    "player": "Evgeni Malkin",
-    "team": "Pittsburgh",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-25T19:29:15+00:00",
-    "player": "Zemgus Girgensons",
-    "team": "Tampa Bay",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-25T19:29:15+00:00",
-    "player": "Brandon Hagel",
-    "team": "Tampa Bay",
     "from": "IR. Expected to be out until at least Nov 25",
     "to": "Cleared"
   }
