@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-08T23:00:27+00:00",
+    "player": "Mika Zibanejad",
+    "team": "N.Y. Rangers",
+    "from": "Available",
+    "to": "IR. Expected to be out until at least Dec 11"
+  },
+  {
+    "ts": "2026-12-08T23:00:27+00:00",
+    "player": "Mason Marchment",
+    "team": "San Jose",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 9"
+  },
+  {
+    "ts": "2026-12-08T23:00:27+00:00",
+    "player": "Bobby McMann",
+    "team": "Seattle",
+    "from": "IR. Expected to be out until at least Dec 10",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-08T23:00:27+00:00",
+    "player": "Andrei Svechnikov",
+    "team": "Carolina",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-08T23:00:27+00:00",
+    "player": "Ryan Greene",
+    "team": "Chicago",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-08T20:00:31+00:00",
     "player": "Kevin Korchinski",
     "team": "Chicago",
@@ -6963,40 +6998,5 @@
     "team": "Tampa Bay",
     "from": "IR. Expected to be out until at least Nov 25",
     "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-25T19:29:15+00:00",
-    "player": "Sean Monahan",
-    "team": "Columbus",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-25T19:29:15+00:00",
-    "player": "Tyler Myers",
-    "team": "Dallas",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-25T19:29:15+00:00",
-    "player": "Declan Carlile",
-    "team": "Pittsburgh",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-25T08:56:00+00:00",
-    "player": "Filip Hallander",
-    "team": "Edmonton",
-    "from": "Available",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-11-25T08:56:00+00:00",
-    "player": "Marc Gatcomb",
-    "team": "Vegas",
-    "from": "Available",
-    "to": "Day-to-Day"
   }
 ]
