@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-10T23:00:26+00:00",
+    "player": "Troy Terry",
+    "team": "Anaheim",
+    "from": "Cleared",
+    "to": "Expected to be out until at least Dec 27"
+  },
+  {
+    "ts": "2026-12-10T23:00:26+00:00",
+    "player": "Scott Wedgewood",
+    "team": "Colorado",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 14"
+  },
+  {
+    "ts": "2026-12-10T23:00:26+00:00",
+    "player": "William Villeneuve",
+    "team": "Toronto",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 30"
+  },
+  {
+    "ts": "2026-12-10T23:00:26+00:00",
+    "player": "Jakob Chychrun",
+    "team": "Washington",
+    "from": "IR. Expected to be out until at least Dec 12",
+    "to": "IR. Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-10T23:00:26+00:00",
+    "player": "Nicholas Robertson",
+    "team": "Pittsburgh",
+    "from": "IR. Expected to be out until at least Dec 12",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-10T23:00:26+00:00",
+    "player": "Fedor Svechkov",
+    "team": "Colorado",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-10T20:00:33+00:00",
     "player": "Zack Bolduc",
     "team": "Montreal",
@@ -6955,48 +6997,6 @@
     "player": "Quentin Musty",
     "team": "San Jose",
     "from": "IR. Expected to be out until at least Jan 1",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-28T08:12:42+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "IR. Expected to be out until at least Dec 1",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-28T08:12:42+00:00",
-    "player": "Logan Couture",
-    "team": "San Jose",
-    "from": "IR. Expected to be out until at least Jul 1",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-28T08:12:42+00:00",
-    "player": "Jake O'Brien",
-    "team": "Seattle",
-    "from": "IR. Expected to be out until at least Dec 10",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-28T08:12:42+00:00",
-    "player": "William Villeneuve",
-    "team": "Toronto",
-    "from": "IR. Expected to be out until at least Dec 30",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-28T08:12:42+00:00",
-    "player": "Cade Webber",
-    "team": "Toronto",
-    "from": "IR. Expected to be out until at least Dec 26",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-28T08:12:42+00:00",
-    "player": "MacKenzie MacEachern",
-    "team": "Vancouver",
-    "from": "IR. Expected to be out until at least Nov 29",
     "to": "Cleared"
   }
 ]
