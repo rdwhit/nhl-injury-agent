@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-13T20:00:24+00:00",
+    "player": "Hampus Lindholm",
+    "team": "Boston",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 15"
+  },
+  {
+    "ts": "2026-12-13T20:00:24+00:00",
+    "player": "Ryan Pulock",
+    "team": "N.Y. Islanders",
+    "from": "Expected to be out until at least Dec 18",
+    "to": "Expected to be out until at least Dec 20"
+  },
+  {
+    "ts": "2026-12-13T20:00:24+00:00",
+    "player": "Cam York",
+    "team": "Philadelphia",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-13T20:00:24+00:00",
+    "player": "Travis Konecny",
+    "team": "Philadelphia",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
     "ts": "2026-12-13T17:00:24+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6970,33 +6998,5 @@
     "team": "Utah",
     "from": "Available",
     "to": "Expected to be out until at least Dec 2"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Filip Chytil",
-    "team": "Vancouver",
-    "from": "Expected to be out until at least Dec 4",
-    "to": "IR. Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Jakob Chychrun",
-    "team": "Washington",
-    "from": "Day-to-Day",
-    "to": "IR. Expected to be out until at least Dec 7"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Rasmus Sandin",
-    "team": "Washington",
-    "from": "IR. Expected to be out until at least Dec 15",
-    "to": "IR. Expected to be out until at least Dec 1"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Ivan Demidov",
-    "team": "Montreal",
-    "from": "IR. Expected to be out until at least Nov 30",
-    "to": "Cleared"
   }
 ]
