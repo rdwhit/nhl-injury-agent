@@ -1,5 +1,124 @@
 [
   {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Hampus Lindholm",
+    "team": "Boston",
+    "from": "Expected to be out until at least Dec 15",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "MacKenzie Blackwood",
+    "team": "Colorado",
+    "from": "Expected to be out until at least Dec 14",
+    "to": "Expected to be out until at least Dec 18"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Lars Eller",
+    "team": "Florida",
+    "from": "Expected to be out until at least Dec 14",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Kaiden Guhle",
+    "team": "Montreal",
+    "from": "IR. Expected to be out until at least Dec 14",
+    "to": "IR. Expected to be out until at least Dec 22"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Quentin Musty",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jan 1"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Tyler Tucker",
+    "team": "St. Louis",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 27"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Nikita Kucherov",
+    "team": "Tampa Bay",
+    "from": "Expected to be out until at least Dec 15",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Anthony Cirelli",
+    "team": "Tampa Bay",
+    "from": "Expected to be out until at least Dec 15",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Cade Webber",
+    "team": "Toronto",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Mikhail Sergachev",
+    "team": "Utah",
+    "from": "IR. Expected to be out until at least Dec 14",
+    "to": "IR. Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Jake DeBrusk",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Dec 14",
+    "to": "IR. Expected to be out until at least Dec 19"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 30"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Travis Konecny",
+    "team": "Philadelphia",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-14T17:00:30+00:00",
+    "player": "Cam York",
+    "team": "Philadelphia",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-14T02:00:26+00:00",
     "player": "Eeli Tolvanen",
     "team": "N.Y. Rangers",
@@ -6879,124 +6998,5 @@
     "team": "Utah",
     "from": "Expected to be out until at least Dec 2",
     "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-01T16:05:18+00:00",
-    "player": "Daniil But",
-    "team": "Utah",
-    "from": "Expected to be out until at least Dec 2",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-01T16:05:18+00:00",
-    "player": "Brendan Gallagher",
-    "team": "Vancouver",
-    "from": "IR. Expected to be out until at least Dec 1",
-    "to": "IR. Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-01T16:05:18+00:00",
-    "player": "MacKenzie MacEachern",
-    "team": "Vancouver",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 30"
-  },
-  {
-    "ts": "2026-12-01T16:05:18+00:00",
-    "player": "Jordan Kyrou",
-    "team": "Washington",
-    "from": "IR. Expected to be out until at least Dec 1",
-    "to": "IR. Expected to be out until at least Dec 3"
-  },
-  {
-    "ts": "2026-12-01T16:05:18+00:00",
-    "player": "Brenden Dillon",
-    "team": "New Jersey",
-    "from": "Expected to be out until at least Dec 5",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Laurent Brossoit",
-    "team": "Anaheim",
-    "from": "Available",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Elias Lindholm",
-    "team": "Boston",
-    "from": "Day-to-Day",
-    "to": "IR. Expected to be out until at least Jan 1"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "David Pastrnak",
-    "team": "Boston",
-    "from": "Day-to-Day",
-    "to": "IR. Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Zach Benson",
-    "team": "Buffalo",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 6"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Nikolaj Ehlers",
-    "team": "Carolina",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 3"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Logan Stankoven",
-    "team": "Carolina",
-    "from": "Available",
-    "to": "Expected to be out until at least Dec 3"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Tyler Bertuzzi",
-    "team": "Chicago",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 3"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Kyle Capobianco",
-    "team": "Dallas",
-    "from": "IR. Expected to be out until at least Dec 1",
-    "to": "IR. Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "William Wallinder",
-    "team": "Detroit",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 3"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Colton Dach",
-    "team": "Edmonton",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 3"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Danila Yurov",
-    "team": "Minnesota",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 8"
-  },
-  {
-    "ts": "2026-12-01T05:56:51+00:00",
-    "player": "Kaiden Guhle",
-    "team": "Montreal",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 2"
   }
 ]
