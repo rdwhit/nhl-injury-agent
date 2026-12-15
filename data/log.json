@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-15T02:00:29+00:00",
+    "player": "Ivan Demidov",
+    "team": "Montreal",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 18"
+  },
+  {
+    "ts": "2026-12-15T02:00:29+00:00",
+    "player": "Trevor van Riemsdyk",
+    "team": "Pittsburgh",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Dec 17"
+  },
+  {
     "ts": "2026-12-14T23:00:27+00:00",
     "player": "Porter Martone",
     "team": "Philadelphia",
@@ -6984,19 +6998,5 @@
     "team": "Buffalo",
     "from": "IR. Expected to be out until at least Dec 1",
     "to": "IR. Expected to be out until at least Dec 3"
-  },
-  {
-    "ts": "2026-12-01T16:05:18+00:00",
-    "player": "Matt Grzelcyk",
-    "team": "Buffalo",
-    "from": "IR. Expected to be out until at least Dec 1",
-    "to": "IR. Expected to be out until at least Dec 10"
-  },
-  {
-    "ts": "2026-12-01T16:05:18+00:00",
-    "player": "Logan Stankoven",
-    "team": "Carolina",
-    "from": "Expected to be out until at least Dec 3",
-    "to": "Day-to-Day"
   }
 ]
