@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-16T20:00:27+00:00",
+    "player": "Logan O'Connor",
+    "team": "Colorado",
+    "from": "Cleared",
+    "to": "Expected to be out until at least Dec 27"
+  },
+  {
+    "ts": "2026-12-16T20:00:27+00:00",
+    "player": "Egor Chinakhov",
+    "team": "Pittsburgh",
+    "from": "IR. Expected to be out until at least Dec 18",
+    "to": "IR. Expected to be out until at least Dec 29"
+  },
+  {
     "ts": "2026-12-16T17:00:30+00:00",
     "player": "Michael Rasmussen",
     "team": "Detroit",
@@ -6984,19 +6998,5 @@
     "team": "Dallas",
     "from": "Cleared",
     "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-02T05:00:26+00:00",
-    "player": "Simon Edvinsson",
-    "team": "Detroit",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 8"
-  },
-  {
-    "ts": "2026-12-02T05:00:26+00:00",
-    "player": "Jakub Dvorak",
-    "team": "Los Angeles",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 30"
   }
 ]
