@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-17T17:59:17+00:00",
+    "player": "Chris Kreider",
+    "team": "Montreal",
+    "from": "IR. Expected to be out until at least Jan 2",
+    "to": "IR. Expected to be out until at least Dec 22"
+  },
+  {
+    "ts": "2026-12-17T17:59:17+00:00",
+    "player": "Jonathan Huberdeau",
+    "team": "Calgary",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-17T17:00:51+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6984,19 +6998,5 @@
     "team": "Columbus",
     "from": "IR. Expected to be out until at least Dec 5",
     "to": "IR. Expected to be out until at least Dec 3"
-  },
-  {
-    "ts": "2026-12-02T17:00:31+00:00",
-    "player": "William Wallinder",
-    "team": "Detroit",
-    "from": "Expected to be out until at least Dec 3",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-02T17:00:31+00:00",
-    "player": "Mason Appleton",
-    "team": "Detroit",
-    "from": "Expected to be out until at least Dec 3",
-    "to": "Day-to-Day"
   }
 ]
