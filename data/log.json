@@ -1,5 +1,82 @@
 [
   {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Jeff Malott",
+    "team": "Anaheim",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Dec 27"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Trent Frederic",
+    "team": "Edmonton",
+    "from": "Expected to be out until at least Dec 19",
+    "to": "IR. Expected to be out until at least Dec 27"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Jared McCann",
+    "team": "Seattle",
+    "from": "IR. Expected to be out until at least Jan 2",
+    "to": "IR. Expected to be out until at least Dec 17"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Adam Sykora",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Jan 25",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Tyler Tucker",
+    "team": "St. Louis",
+    "from": "IR. Expected to be out until at least Dec 27",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Dec 31",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Quentin Musty",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jan 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "Cade Webber",
+    "team": "Toronto",
+    "from": "IR. Expected to be out until at least Dec 26",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-17T22:20:53+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Dec 30",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-17T20:00:30+00:00",
     "player": "Hampus Lindholm",
     "team": "Boston",
@@ -6921,82 +6998,5 @@
     "team": "Columbus",
     "from": "Day-to-Day",
     "to": "Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Conor Garland",
-    "team": "Columbus",
-    "from": "IR. Expected to be out until at least Dec 3",
-    "to": "IR. Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Radek Faksa",
-    "team": "Dallas",
-    "from": "Expected to be out until at least Dec 9",
-    "to": "IR. Expected to be out until at least Dec 9"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Warren Foegele",
-    "team": "Ottawa",
-    "from": "IR. Expected to be out until at least Dec 27",
-    "to": "IR. Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "William Eklund",
-    "team": "Ottawa",
-    "from": "IR. Expected to be out until at least Jan 5",
-    "to": "IR. Expected to be out until at least Dec 27"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Berkly Catton",
-    "team": "Seattle",
-    "from": "IR. Expected to be out until at least Dec 6",
-    "to": "IR. Expected to be out until at least May 1"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Pavel Buchnevich",
-    "team": "St. Louis",
-    "from": "Cleared",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Anthony Cirelli",
-    "team": "Tampa Bay",
-    "from": "Cleared",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Nate Schmidt",
-    "team": "Utah",
-    "from": "IR. Expected to be out until at least Dec 15",
-    "to": "IR. Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Lucas Condotta",
-    "team": "Montreal",
-    "from": "IR. Expected to be out until at least Dec 27",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Jimmy Snuggerud",
-    "team": "St. Louis",
-    "from": "IR. Expected to be out until at least Dec 2",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Brandon Carlo",
-    "team": "St. Louis",
-    "from": "IR. Expected to be out until at least Dec 2",
-    "to": "Cleared"
   }
 ]
