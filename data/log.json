@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-17T20:00:30+00:00",
+    "player": "Hampus Lindholm",
+    "team": "Boston",
+    "from": "Expected to be out until at least Jan 1",
+    "to": "IR. Expected to be out until at least Jan 1"
+  },
+  {
+    "ts": "2026-12-17T20:00:30+00:00",
+    "player": "Trent Frederic",
+    "team": "Edmonton",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 19"
+  },
+  {
+    "ts": "2026-12-17T20:00:30+00:00",
+    "player": "Ivan Demidov",
+    "team": "Montreal",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 22"
+  },
+  {
+    "ts": "2026-12-17T20:00:30+00:00",
+    "player": "Mikhail Sergachev",
+    "team": "Utah",
+    "from": "IR. Expected to be out until at least Dec 26",
+    "to": "IR. Expected to be out until at least Dec 17"
+  },
+  {
+    "ts": "2026-12-17T20:00:30+00:00",
+    "player": "Jakob Chychrun",
+    "team": "Washington",
+    "from": "IR. Expected to be out until at least Dec 17",
+    "to": "IR. Expected to be out until at least Dec 19"
+  },
+  {
+    "ts": "2026-12-17T20:00:30+00:00",
+    "player": "David Pastrnak",
+    "team": "Boston",
+    "from": "IR. Expected to be out until at least Dec 17",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-17T17:59:17+00:00",
     "player": "Chris Kreider",
     "team": "Montreal",
@@ -6956,47 +6998,5 @@
     "team": "St. Louis",
     "from": "IR. Expected to be out until at least Dec 2",
     "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T20:00:29+00:00",
-    "player": "Logan Stankoven",
-    "team": "Carolina",
-    "from": "Day-to-Day",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T17:00:31+00:00",
-    "player": "Roger McQueen",
-    "team": "Anaheim",
-    "from": "Expected to be out until at least Dec 4",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-02T17:00:31+00:00",
-    "player": "Zach Benson",
-    "team": "Buffalo",
-    "from": "Expected to be out until at least Dec 3",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-02T17:00:31+00:00",
-    "player": "Brennan Othmann",
-    "team": "Calgary",
-    "from": "Expected to be out until at least Dec 3",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-02T17:00:31+00:00",
-    "player": "Ryan Ellis",
-    "team": "Chicago",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-12-02T17:00:31+00:00",
-    "player": "Conor Garland",
-    "team": "Columbus",
-    "from": "IR. Expected to be out until at least Dec 5",
-    "to": "IR. Expected to be out until at least Dec 3"
   }
 ]
