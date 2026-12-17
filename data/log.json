@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-17T01:50:58+00:00",
+    "player": "Porter Martone",
+    "team": "Philadelphia",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-16T20:00:27+00:00",
     "player": "Logan O'Connor",
     "team": "Colorado",
@@ -6991,12 +6998,5 @@
     "team": "Chicago",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-12-02T05:00:26+00:00",
-    "player": "Radek Faksa",
-    "team": "Dallas",
-    "from": "Cleared",
-    "to": "Day-to-Day"
   }
 ]
