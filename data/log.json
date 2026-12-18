@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-18T05:00:30+00:00",
+    "player": "Nate Danielson",
+    "team": "Detroit",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-18T05:00:30+00:00",
+    "player": "Darcy Kuemper",
+    "team": "Los Angeles",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-18T05:00:30+00:00",
+    "player": "Rickard Rakell",
+    "team": "Pittsburgh",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-18T05:00:30+00:00",
+    "player": "Pavel Buchnevich",
+    "team": "St. Louis",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
     "ts": "2026-12-18T02:00:47+00:00",
     "player": "John Gibson",
     "team": "Detroit",
@@ -6969,34 +6997,6 @@
     "player": "Jakub Dvorak",
     "team": "Los Angeles",
     "from": "IR. Expected to be out until at least Dec 30",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T23:00:29+00:00",
-    "player": "Aidan Thompson",
-    "team": "N.Y. Rangers",
-    "from": "IR. Expected to be out until at least Dec 31",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T23:00:29+00:00",
-    "player": "Quentin Musty",
-    "team": "San Jose",
-    "from": "IR. Expected to be out until at least Jan 1",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T23:00:29+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "IR. Expected to be out until at least Dec 29",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T23:00:29+00:00",
-    "player": "Logan Couture",
-    "team": "San Jose",
-    "from": "IR. Expected to be out until at least Jul 1",
     "to": "Cleared"
   }
 ]
