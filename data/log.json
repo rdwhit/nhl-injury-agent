@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-19T08:00:26+00:00",
+    "player": "B. Horvat",
+    "team": "N.Y. Islanders",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-19T08:00:26+00:00",
+    "player": "Mitchell Chaffee",
+    "team": "N.Y. Islanders",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
     "ts": "2026-12-19T05:00:26+00:00",
     "player": "Jason Zucker",
     "team": "Buffalo",
@@ -6984,19 +6998,5 @@
     "team": "Minnesota",
     "from": "Expected to be out until at least Dec 8",
     "to": "IR. Expected to be out until at least Dec 18"
-  },
-  {
-    "ts": "2026-12-03T17:00:28+00:00",
-    "player": "Olli Maatta",
-    "team": "Minnesota",
-    "from": "IR. Expected to be out until at least Dec 3",
-    "to": "IR. Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-03T17:00:28+00:00",
-    "player": "Zack Bolduc",
-    "team": "Montreal",
-    "from": "Expected to be out until at least Dec 5",
-    "to": "Day-to-Day"
   }
 ]
