@@ -1,5 +1,54 @@
 [
   {
+    "ts": "2026-12-20T11:00:29+00:00",
+    "player": "Tyler Tucker",
+    "team": "St. Louis",
+    "from": "IR. Expected to be out until at least Dec 27",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-20T11:00:29+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-20T11:00:29+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Dec 31",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-20T11:00:29+00:00",
+    "player": "Quentin Musty",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jan 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-20T11:00:29+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-20T11:00:29+00:00",
+    "player": "Cade Webber",
+    "team": "Toronto",
+    "from": "IR. Expected to be out until at least Dec 26",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-20T11:00:29+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Dec 30",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-20T08:00:42+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6949,54 +6998,5 @@
     "team": "Carolina",
     "from": "Expected to be out until at least Dec 5",
     "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-04T15:10:58+00:00",
-    "player": "Nikolaj Ehlers",
-    "team": "Carolina",
-    "from": "Expected to be out until at least Dec 5",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-04T15:10:58+00:00",
-    "player": "Ryan Ellis",
-    "team": "Chicago",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-12-04T15:10:58+00:00",
-    "player": "Fedor Svechkov",
-    "team": "Colorado",
-    "from": "Expected to be out until at least Dec 5",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-04T15:10:58+00:00",
-    "player": "Denton Mateychuk",
-    "team": "Columbus",
-    "from": "Expected to be out until at least Dec 5",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-04T15:10:58+00:00",
-    "player": "Mason Appleton",
-    "team": "Detroit",
-    "from": "Expected to be out until at least Dec 5",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-04T15:10:58+00:00",
-    "player": "William Wallinder",
-    "team": "Detroit",
-    "from": "Expected to be out until at least Dec 5",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-04T15:10:58+00:00",
-    "player": "Simon Edvinsson",
-    "team": "Detroit",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 5"
   }
 ]
