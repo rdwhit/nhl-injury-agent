@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-20T17:00:29+00:00",
+    "player": "Jason Zucker",
+    "team": "Buffalo",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Jan 9"
+  },
+  {
+    "ts": "2026-12-20T17:00:29+00:00",
+    "player": "Owen Tippett",
+    "team": "Philadelphia",
+    "from": "Cleared",
+    "to": "Expected to be out until at least Dec 27"
+  },
+  {
     "ts": "2026-12-20T14:00:39+00:00",
     "player": "Will Borgen",
     "team": "Boston",
@@ -6984,19 +6998,5 @@
     "team": "N.Y. Rangers",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 31"
-  },
-  {
-    "ts": "2026-12-04T20:00:24+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 29"
-  },
-  {
-    "ts": "2026-12-04T20:00:24+00:00",
-    "player": "Quentin Musty",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jan 1"
   }
 ]
