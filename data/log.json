@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-20T19:26:13+00:00",
+    "player": "Will Borgen",
+    "team": "Boston",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-20T19:26:13+00:00",
+    "player": "Mikko Rantanen",
+    "team": "Dallas",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Jan 15"
+  },
+  {
+    "ts": "2026-12-20T19:26:13+00:00",
+    "player": "Yaroslav Askarov",
+    "team": "San Jose",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Dec 28"
+  },
+  {
+    "ts": "2026-12-20T19:26:13+00:00",
+    "player": "Lian Bichsel",
+    "team": "Dallas",
+    "from": "IR. Expected to be out until at least Dec 22",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-20T17:00:29+00:00",
     "player": "Jason Zucker",
     "team": "Buffalo",
@@ -6970,33 +6998,5 @@
     "team": "Montreal",
     "from": "Day-to-Day",
     "to": "Expected to be out until at least Dec 6"
-  },
-  {
-    "ts": "2026-12-04T20:00:24+00:00",
-    "player": "Johnathan Kovacevic",
-    "team": "New Jersey",
-    "from": "IR. Expected to be out until at least Dec 12",
-    "to": "IR. Expected to be out until at least Dec 26"
-  },
-  {
-    "ts": "2026-12-04T20:00:24+00:00",
-    "player": "Jesper Bratt",
-    "team": "New Jersey",
-    "from": "Expected to be out until at least Dec 9",
-    "to": "IR. Expected to be out until at least Dec 9"
-  },
-  {
-    "ts": "2026-12-04T20:00:24+00:00",
-    "player": "Adam Fox",
-    "team": "N.Y. Rangers",
-    "from": "Available",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-04T20:00:24+00:00",
-    "player": "Aidan Thompson",
-    "team": "N.Y. Rangers",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 31"
   }
 ]
