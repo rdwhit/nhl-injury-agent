@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-21T21:12:20+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-21T21:12:20+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Dec 31",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-21T21:12:20+00:00",
+    "player": "Quentin Musty",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jan 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-21T21:12:20+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-21T21:12:20+00:00",
+    "player": "Cade Webber",
+    "team": "Toronto",
+    "from": "IR. Expected to be out until at least Dec 26",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-21T21:12:20+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Dec 30",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-21T20:00:31+00:00",
     "player": "Chris Kreider",
     "team": "Montreal",
@@ -6956,47 +6998,5 @@
     "team": "N.Y. Rangers",
     "from": "Day-to-Day",
     "to": "IR. Expected to be out until at least Dec 8"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "Nicholas Robertson",
-    "team": "Pittsburgh",
-    "from": "IR. Expected to be out until at least Dec 5",
-    "to": "IR. Expected to be out until at least Dec 8"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "Nick Schmaltz",
-    "team": "Utah",
-    "from": "IR. Expected to be out until at least Dec 5",
-    "to": "IR. Expected to be out until at least Dec 10"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "Nate Schmidt",
-    "team": "Utah",
-    "from": "IR. Expected to be out until at least Dec 5",
-    "to": "IR. Expected to be out until at least Dec 10"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "Brendan Gallagher",
-    "team": "Vancouver",
-    "from": "IR. Expected to be out until at least Dec 5",
-    "to": "IR. Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "Rasmus Sandin",
-    "team": "Washington",
-    "from": "IR. Expected to be out until at least Dec 5",
-    "to": "IR. Expected to be out until at least Dec 7"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "Denton Mateychuk",
-    "team": "Columbus",
-    "from": "Day-to-Day",
-    "to": "Cleared"
   }
 ]
