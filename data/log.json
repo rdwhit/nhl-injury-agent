@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-21T20:00:31+00:00",
+    "player": "Chris Kreider",
+    "team": "Montreal",
+    "from": "IR. Expected to be out until at least Dec 26",
+    "to": "IR. Expected to be out until at least Dec 22"
+  },
+  {
+    "ts": "2026-12-21T20:00:31+00:00",
+    "player": "B. Horvat",
+    "team": "N.Y. Islanders",
+    "from": "Expected to be out until at least Jan 20",
+    "to": "IR. Expected to be out until at least Jan 20"
+  },
+  {
+    "ts": "2026-12-21T20:00:31+00:00",
+    "player": "Max Domi",
+    "team": "Toronto",
+    "from": "IR. Expected to be out until at least Apr 10",
+    "to": "IR. Expected to be out until at least Sep 15"
+  },
+  {
+    "ts": "2026-12-21T20:00:31+00:00",
+    "player": "Pavel Buchnevich",
+    "team": "St. Louis",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-21T17:00:47+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6970,33 +6998,5 @@
     "team": "Columbus",
     "from": "Day-to-Day",
     "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "David Pastrnak",
-    "team": "Boston",
-    "from": "IR. Expected to be out until at least Dec 5",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-05T18:16:37+00:00",
-    "player": "Noel Acciari",
-    "team": "Philadelphia",
-    "from": "Cleared",
-    "to": "Expected to be out until at least Dec 8"
-  },
-  {
-    "ts": "2026-12-05T18:16:37+00:00",
-    "player": "Sam O'Reilly",
-    "team": "Tampa Bay",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 7"
-  },
-  {
-    "ts": "2026-12-05T18:16:37+00:00",
-    "player": "Victor Hedman",
-    "team": "Tampa Bay",
-    "from": "IR. Expected to be out until at least Dec 5",
-    "to": "IR. Expected to be out until at least Dec 7"
   }
 ]
