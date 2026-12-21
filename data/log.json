@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-12-21T23:00:33+00:00",
+    "player": "Matvei Michkov",
+    "team": "Philadelphia",
+    "from": "Cleared",
+    "to": "Expected to be out until at least Dec 27"
+  },
+  {
+    "ts": "2026-12-21T23:00:33+00:00",
+    "player": "Victor Olofsson",
+    "team": "Vegas",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 22"
+  },
+  {
     "ts": "2026-12-21T21:12:20+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6984,19 +6998,5 @@
     "team": "Nashville",
     "from": "Cleared",
     "to": "Expected to be out until at least Dec 6"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "Amadeus Lombardi",
-    "team": "New Jersey",
-    "from": "Expected to be out until at least Dec 7",
-    "to": "Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-05T20:00:30+00:00",
-    "player": "Pavel Dorofeyev",
-    "team": "N.Y. Rangers",
-    "from": "Day-to-Day",
-    "to": "IR. Expected to be out until at least Dec 8"
   }
 ]
