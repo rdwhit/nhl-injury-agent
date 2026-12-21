@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-21T08:00:29+00:00",
+    "player": "Tyler Myers",
+    "team": "Dallas",
+    "from": "Expected to be out until at least Dec 22",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-21T08:00:29+00:00",
+    "player": "Shakir Mukhamadullin",
+    "team": "Edmonton",
+    "from": "Expected to be out until at least Dec 27",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-21T08:00:29+00:00",
+    "player": "Andrei Vasilevskiy",
+    "team": "Tampa Bay",
+    "from": "Expected to be out until at least Dec 22",
+    "to": "Day-to-Day"
+  },
+  {
     "ts": "2026-12-21T05:00:32+00:00",
     "player": "Ryan Poehling",
     "team": "Anaheim",
@@ -6977,26 +6998,5 @@
     "team": "Detroit",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 5"
-  },
-  {
-    "ts": "2026-12-05T17:00:23+00:00",
-    "player": "Zach Hyman",
-    "team": "Edmonton",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "IR. Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-05T17:00:23+00:00",
-    "player": "Jakub Dvorak",
-    "team": "Los Angeles",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 30"
-  },
-  {
-    "ts": "2026-12-05T17:00:23+00:00",
-    "player": "Ryan Pulock",
-    "team": "N.Y. Islanders",
-    "from": "Expected to be out until at least Dec 7",
-    "to": "Expected to be out until at least Dec 10"
   }
 ]
