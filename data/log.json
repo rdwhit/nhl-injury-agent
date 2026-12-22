@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-22T08:00:29+00:00",
+    "player": "Elias Pettersson",
+    "team": "Vancouver",
+    "from": "Expected to be out until at least Dec 26",
+    "to": "Expected to be out until at least Jan 5"
+  },
+  {
     "ts": "2026-12-22T05:00:28+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6991,12 +6998,5 @@
     "team": "Vegas",
     "from": "Available",
     "to": "Expected to be out until at least Dec 8"
-  },
-  {
-    "ts": "2026-12-05T23:00:24+00:00",
-    "player": "Mattias Samuelsson",
-    "team": "Buffalo",
-    "from": "Expected to be out until at least Jan 4",
-    "to": "IR. Expected to be out until at least Jan 4"
   }
 ]
