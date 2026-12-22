@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-22T23:00:56+00:00",
+    "player": "Adam Fantilli",
+    "team": "Columbus",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-22T23:00:56+00:00",
+    "player": "Mikko Rantanen",
+    "team": "Dallas",
+    "from": "IR. Expected to be out until at least Jan 15",
+    "to": "IR. Expected to be out until at least Jan 17"
+  },
+  {
+    "ts": "2026-12-22T23:00:56+00:00",
+    "player": "Tyler Seguin",
+    "team": "Dallas",
+    "from": "IR. Expected to be out until at least Jan 12",
+    "to": "IR. Expected to be out until at least Jan 17"
+  },
+  {
+    "ts": "2026-12-22T23:00:56+00:00",
+    "player": "Owen Tippett",
+    "team": "Philadelphia",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Jan 7"
+  },
+  {
     "ts": "2026-12-22T19:31:07+00:00",
     "player": "Ukko-Pekka Luukkonen",
     "team": "Buffalo",
@@ -6970,33 +6998,5 @@
     "team": "Nashville",
     "from": "Expected to be out until at least Dec 6",
     "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Adam Fox",
-    "team": "N.Y. Rangers",
-    "from": "Expected to be out until at least Dec 7",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Aidan Thompson",
-    "team": "N.Y. Rangers",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 31"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Noel Acciari",
-    "team": "Philadelphia",
-    "from": "Expected to be out until at least Dec 8",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 29"
   }
 ]
