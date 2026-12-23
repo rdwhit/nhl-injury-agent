@@ -1,5 +1,54 @@
 [
   {
+    "ts": "2026-12-23T05:00:32+00:00",
+    "player": "Dmitri Voronkov",
+    "team": "Columbus",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-23T05:00:32+00:00",
+    "player": "Jason Robertson",
+    "team": "Dallas",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-23T05:00:32+00:00",
+    "player": "Michael Misa",
+    "team": "San Jose",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-23T05:00:32+00:00",
+    "player": "Ivar Stenberg",
+    "team": "San Jose",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-23T05:00:32+00:00",
+    "player": "Ryker Evans",
+    "team": "Seattle",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-23T05:00:32+00:00",
+    "player": "Rasmus Andersson",
+    "team": "Vegas",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 26"
+  },
+  {
+    "ts": "2026-12-23T05:00:32+00:00",
+    "player": "Victor Olofsson",
+    "team": "Vegas",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 26"
+  },
+  {
     "ts": "2026-12-22T23:00:56+00:00",
     "player": "Adam Fantilli",
     "team": "Columbus",
@@ -6948,55 +6997,6 @@
     "player": "William Wallinder",
     "team": "Detroit",
     "from": "Expected to be out until at least Dec 9",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Michael Rasmussen",
-    "team": "Detroit",
-    "from": "Expected to be out until at least Dec 9",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Simon Edvinsson",
-    "team": "Detroit",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 9"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Yakov Trenin",
-    "team": "Minnesota",
-    "from": "Expected to be out until at least Dec 8",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Zack Bolduc",
-    "team": "Montreal",
-    "from": "Expected to be out until at least Dec 6",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Mike Matheson",
-    "team": "Montreal",
-    "from": "IR. Expected to be out until at least Dec 6",
-    "to": "IR. Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Kaiden Guhle",
-    "team": "Montreal",
-    "from": "Expected to be out until at least Dec 6",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-06T17:00:25+00:00",
-    "player": "Nino Niederreiter",
-    "team": "Nashville",
-    "from": "Expected to be out until at least Dec 6",
     "to": "Day-to-Day"
   }
 ]
