@@ -27,9 +27,9 @@
     "team": "Anaheim",
     "position": "RW",
     "injury": "Lower Body",
-    "status": "Expected to be out until at least Dec 27",
+    "status": "Day-to-Day",
     "comment": "RW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Matthew Poitras": {
     "team": "Boston",
@@ -59,9 +59,9 @@
     "team": "Buffalo",
     "position": "C",
     "injury": "Lower Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Mattias Samuelsson": {
     "team": "Buffalo",
@@ -69,7 +69,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Jan 4",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Olen Zellweger": {
     "team": "Buffalo",
@@ -85,7 +85,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Jan 9",
     "comment": "LW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Jonathan Huberdeau": {
     "team": "Calgary",
@@ -125,7 +125,7 @@
     "injury": "Shoulder",
     "status": "IR. Expected to be out until at least Mar 23",
     "comment": "C Shoulder",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Cale Makar": {
     "team": "Colorado",
@@ -141,7 +141,7 @@
     "injury": "Shoulder",
     "status": "IR. Expected to be out until at least Apr 3",
     "comment": "G Shoulder",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Isac Lundestrom": {
     "team": "Columbus",
@@ -181,7 +181,7 @@
     "injury": "Abdomen",
     "status": "IR. Expected to be out until at least Jan 12",
     "comment": "C Abdomen",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Colin Blackwell": {
     "team": "Dallas",
@@ -213,7 +213,7 @@
     "injury": "Knee",
     "status": "IR. Expected to be out until at least Jan 30",
     "comment": "G Knee",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Matthew Savoie": {
     "team": "Edmonton",
@@ -245,7 +245,7 @@
     "injury": "Neck",
     "status": "IR. Expected to be out until at least Jan 24",
     "comment": "LW Neck",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Corey Perry": {
     "team": "Los Angeles",
@@ -267,9 +267,9 @@
     "team": "Los Angeles",
     "position": "LW",
     "injury": "Personal",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "LW Personal",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Filip Gustavsson": {
     "team": "Minnesota",
@@ -283,9 +283,9 @@
     "team": "Montreal",
     "position": "RW",
     "injury": "Undisclosed",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "RW Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Kaiden Guhle": {
     "team": "Montreal",
@@ -293,7 +293,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Dec 27",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Seamus Casey": {
     "team": "New Jersey",
@@ -309,7 +309,7 @@
     "injury": "Pectoral",
     "status": "IR. Expected to be out until at least Mar 11",
     "comment": "C Pectoral",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Johnathan Kovacevic": {
     "team": "New Jersey",
@@ -317,7 +317,7 @@
     "injury": "Ankle",
     "status": "IR. Expected to be out until at least Jan 4",
     "comment": "D Ankle",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Mathew Barzal": {
     "team": "N.Y. Islanders",
@@ -389,7 +389,7 @@
     "injury": "Jaw",
     "status": "IR. Expected to be out until at least Jan 18",
     "comment": "LW Jaw",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Ridly Greig": {
     "team": "Ottawa",
@@ -413,7 +413,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Jan 3",
     "comment": "G Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Justin Brazeau": {
     "team": "Pittsburgh",
@@ -445,7 +445,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 29",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Adam Gaudette": {
     "team": "San Jose",
@@ -469,7 +469,7 @@
     "injury": "Ankle",
     "status": "IR. Expected to be out until at least Jul 1",
     "comment": "D Ankle",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Yanni Gourde": {
     "team": "Tampa Bay",
@@ -477,7 +477,7 @@
     "injury": "Lower Body",
     "status": "Expected to be out until at least Dec 28",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Dominic James": {
     "team": "Tampa Bay",
@@ -509,7 +509,7 @@
     "injury": "Back",
     "status": "IR. Expected to be out until at least Sep 15",
     "comment": "C Back",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Michael Carcone": {
     "team": "Utah",
@@ -517,7 +517,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Mar 21",
     "comment": "LW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Filip Chytil": {
     "team": "Vancouver",
@@ -525,7 +525,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "C Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Thatcher Demko": {
     "team": "Vancouver",
@@ -533,7 +533,7 @@
     "injury": "Hip",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "G Hip",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Derek Forbort": {
     "team": "Vancouver",
@@ -549,7 +549,7 @@
     "injury": "Hip",
     "status": "IR. Expected to be out until at least Jul 1",
     "comment": "D Hip",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Alex Ovechkin": {
     "team": "Washington",
@@ -597,7 +597,7 @@
     "injury": "Knee",
     "status": "IR. Expected to be out until at least Jan 31",
     "comment": "D Knee",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Pavel Mintyukov": {
     "team": "Anaheim",
@@ -611,9 +611,9 @@
     "team": "Buffalo",
     "position": "G",
     "injury": "Lower Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "G Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Joel Edmundson": {
     "team": "Los Angeles",
@@ -645,7 +645,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Jan 2",
     "comment": "RW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Logan O'Connor": {
     "team": "Colorado",
@@ -653,7 +653,7 @@
     "injury": "Upper Body",
     "status": "Expected to be out until at least Dec 27",
     "comment": "RW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Zachary L'Heureux": {
     "team": "Colorado",
@@ -853,7 +853,7 @@
     "injury": "Back",
     "status": "IR. Expected to be out until at least Feb 13",
     "comment": "RW Back",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Helge Grans": {
     "team": "Philadelphia",
@@ -941,7 +941,7 @@
     "injury": "Knee",
     "status": "IR. Expected to be out until at least Dec 30",
     "comment": "D Knee",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Kirill Marchenko": {
     "team": "Toronto",
@@ -965,7 +965,7 @@
     "injury": "Shoulder",
     "status": "IR. Expected to be out until at least Feb 12",
     "comment": "D Shoulder",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "MacKenzie MacEachern": {
     "team": "Vancouver",
@@ -1019,9 +1019,9 @@
     "team": "Winnipeg",
     "position": "D",
     "injury": "Lower Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Akil Thomas": {
     "team": "Vancouver",
@@ -1085,7 +1085,7 @@
     "injury": "Impaired Vision",
     "status": "IR. Expected to be out until at least Jan 2",
     "comment": "LW Impaired Vision",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Gustav Forsling": {
     "team": "Florida",
@@ -1133,7 +1133,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Dec 27",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Marco Kasper": {
     "team": "Detroit",
@@ -1165,7 +1165,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Jan 9",
     "comment": "LW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Chase Stillman": {
     "team": "Detroit",
@@ -1205,7 +1205,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Jan 26",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Matt Roy": {
     "team": "Washington",
@@ -1229,7 +1229,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 27",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Danila Yurov": {
     "team": "Minnesota",
@@ -1269,7 +1269,7 @@
     "injury": "Undisclosed",
     "status": "IR. Expected to be out until at least Dec 28",
     "comment": "C Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "J.T. Compher": {
     "team": "Detroit",
@@ -1317,7 +1317,7 @@
     "injury": "Knee",
     "status": "IR. Expected to be out until at least Apr 8",
     "comment": "D Knee",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Ryan Lindgren": {
     "team": "Seattle",
@@ -1339,9 +1339,9 @@
     "team": "Vegas",
     "position": "LW",
     "injury": "Undisclosed",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "LW Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Joel Kiviranta": {
     "team": "Dallas",
@@ -1357,7 +1357,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 31",
     "comment": "G Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Colton Dach": {
     "team": "Edmonton",
@@ -1421,7 +1421,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Jan 20",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "William Eklund": {
     "team": "Ottawa",
@@ -1429,7 +1429,7 @@
     "injury": "Ankle",
     "status": "IR. Expected to be out until at least Jan 2",
     "comment": "LW Ankle",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Oliver Ekman-Larsson": {
     "team": "Toronto",
@@ -1445,7 +1445,7 @@
     "injury": "Neck",
     "status": "IR. Expected to be out until at least Jan 2",
     "comment": "C Neck",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Alex Turcotte": {
     "team": "Los Angeles",
@@ -1485,7 +1485,7 @@
     "injury": "Knee",
     "status": "IR. Expected to be out until at least Sep 15",
     "comment": "G Knee",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Samuel Honzek": {
     "team": "Calgary",
@@ -1557,7 +1557,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Ryan Poehling": {
     "team": "Anaheim",
@@ -1581,7 +1581,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Feb 8",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Eetu Luostarinen": {
     "team": "Florida",
@@ -1597,7 +1597,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Jordan Staal": {
     "team": "Carolina",
@@ -1661,7 +1661,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 28",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Conor Garland": {
     "team": "Columbus",
@@ -1813,7 +1813,7 @@
     "injury": "Undisclosed",
     "status": "IR. Expected to be out until at least Dec 30",
     "comment": "LW Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Justin Sourdif": {
     "team": "Washington",
@@ -1829,7 +1829,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 29",
     "comment": "RW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Pavel Zacha": {
     "team": "Boston",
@@ -1845,7 +1845,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Jan 7",
     "comment": "RW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Ross Johnston": {
     "team": "St. Louis",
@@ -1899,9 +1899,9 @@
     "team": "Pittsburgh",
     "position": "D",
     "injury": "Lower Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Tyson Foerster": {
     "team": "Philadelphia",
@@ -2037,7 +2037,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 29",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Daniil Tarasov": {
     "team": "Detroit",
@@ -2061,7 +2061,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 27",
     "comment": "LW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "John Gibson": {
     "team": "Detroit",
@@ -2093,7 +2093,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "LW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Nick Blankenburg": {
     "team": "Toronto",
@@ -2123,9 +2123,9 @@
     "team": "Pittsburgh",
     "position": "C",
     "injury": "Upper Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "C Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Vincent Desharnais": {
     "team": "Washington",
@@ -2149,7 +2149,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Apr 6",
     "comment": "RW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Victor Hedman": {
     "team": "Tampa Bay",
@@ -2237,7 +2237,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "LW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Brennan Othmann": {
     "team": "Calgary",
@@ -2245,7 +2245,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "LW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Devin Cooley": {
     "team": "Calgary",
@@ -2261,7 +2261,7 @@
     "injury": "Ankle",
     "status": "IR. Expected to be out until at least Dec 31",
     "comment": "D Ankle",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Alex Vlasic": {
     "team": "Chicago",
@@ -2293,7 +2293,7 @@
     "injury": "Shoulder",
     "status": "IR. Expected to be out until at least Dec 30",
     "comment": "D Shoulder",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Joel Eriksson Ek": {
     "team": "Minnesota",
@@ -2421,7 +2421,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 27",
     "comment": "RW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Jonathan Marchessault": {
     "team": "Nashville",
@@ -2501,7 +2501,7 @@
     "injury": "Achilles",
     "status": "IR. Expected to be out until at least Sep 15",
     "comment": "D Achilles",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Sean Monahan": {
     "team": "Columbus",
@@ -2517,7 +2517,7 @@
     "injury": "Lower Body",
     "status": "Day-to-Day",
     "comment": "LW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Michael McCarron": {
     "team": "Minnesota",
@@ -2581,7 +2581,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Jan 30",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Morgan Rielly": {
     "team": "Toronto",
@@ -2709,7 +2709,7 @@
     "injury": "Neck",
     "status": "IR. Expected to be out until at least Jan 30",
     "comment": "D Neck",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Jean-Gabriel Pageau": {
     "team": "N.Y. Islanders",
@@ -2749,7 +2749,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Isak Rosen": {
     "team": "Winnipeg",
@@ -2765,7 +2765,7 @@
     "injury": "Undisclosed",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "D Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Artemi Panarin": {
     "team": "Los Angeles",
@@ -2885,7 +2885,7 @@
     "injury": "Shoulder",
     "status": "IR. Expected to be out until at least Mar 30",
     "comment": "C Shoulder",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Beckett Sennecke": {
     "team": "Anaheim",
@@ -2925,7 +2925,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Feb 20",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Nicholas Robertson": {
     "team": "Pittsburgh",
@@ -2941,7 +2941,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Jan 3",
     "comment": "RW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Quinn Hughes": {
     "team": "Minnesota",
@@ -2965,7 +2965,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Jan 30",
     "comment": "RW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Connor McMichael": {
     "team": "St. Louis",
@@ -2989,7 +2989,7 @@
     "injury": "Upper Body",
     "status": "Expected to be out until at least Jan 5",
     "comment": "C Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Martin Pospisil": {
     "team": "Calgary",
@@ -3069,7 +3069,7 @@
     "injury": "Knee",
     "status": "IR. Expected to be out until at least Sep 15",
     "comment": "C Knee",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Tyson Kozak": {
     "team": "Buffalo",
@@ -3101,7 +3101,7 @@
     "injury": "Knee",
     "status": "IR. Expected to be out until at least Dec 28",
     "comment": "C Knee",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Marc Gatcomb": {
     "team": "Vegas",
@@ -3125,7 +3125,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "RW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Denton Mateychuk": {
     "team": "Columbus",
@@ -3157,7 +3157,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Martin Necas": {
     "team": "Colorado",
@@ -3181,7 +3181,7 @@
     "injury": "Upper Body",
     "status": "Day-to-Day",
     "comment": "RW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Jordan Greenway": {
     "team": "Chicago",
@@ -3221,7 +3221,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Dec 29",
     "comment": "RW Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Brenden Dillon": {
     "team": "New Jersey",
@@ -3237,7 +3237,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 30",
     "comment": "LW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Berkly Catton": {
     "team": "Seattle",
@@ -3245,7 +3245,7 @@
     "injury": "Knee",
     "status": "IR. Expected to be out until at least May 1",
     "comment": "C Knee",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Bobby McMann": {
     "team": "Seattle",
@@ -3269,7 +3269,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Elias Lindholm": {
     "team": "Boston",
@@ -3277,7 +3277,7 @@
     "injury": "Wrist",
     "status": "IR. Expected to be out until at least Apr 1",
     "comment": "C Wrist",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Laurent Brossoit": {
     "team": "Anaheim",
@@ -3317,7 +3317,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Jan 2",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Casey Mittelstadt": {
     "team": "Boston",
@@ -3373,7 +3373,7 @@
     "injury": "Ankle",
     "status": "Expected to be out until at least Jan 2",
     "comment": "G Ankle",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Fedor Svechkov": {
     "team": "Colorado",
@@ -3461,7 +3461,7 @@
     "injury": "Hamstring",
     "status": "IR. Expected to be out until at least Dec 27",
     "comment": "C Hamstring",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Cody Glass": {
     "team": "New Jersey",
@@ -3515,9 +3515,9 @@
     "team": "Boston",
     "position": "D",
     "injury": "Undisclosed",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "D Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Tanner Jeannot": {
     "team": "Boston",
@@ -3549,7 +3549,7 @@
     "injury": "Forearm",
     "status": "IR. Expected to be out until at least Feb 13",
     "comment": "D Forearm",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Connor Murphy": {
     "team": "Edmonton",
@@ -3597,7 +3597,7 @@
     "injury": "Arm",
     "status": "IR. Expected to be out until at least Jan 7",
     "comment": "C Arm",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Brock Nelson": {
     "team": "Colorado",
@@ -3613,7 +3613,7 @@
     "injury": "Upper Body",
     "status": "IR. Expected to be out until at least Jan 1",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Tyler Toffoli": {
     "team": "San Jose",
@@ -3629,7 +3629,7 @@
     "injury": "Undisclosed",
     "status": "IR. Expected to be out until at least Dec 27",
     "comment": "C Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Andrei Vasilevskiy": {
     "team": "Tampa Bay",
@@ -3645,7 +3645,7 @@
     "injury": "Finger",
     "status": "IR. Expected to be out until at least Jan 12",
     "comment": "C Finger",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Nate Danielson": {
     "team": "Detroit",
@@ -3661,7 +3661,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "G Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Shakir Mukhamadullin": {
     "team": "Edmonton",
@@ -3669,15 +3669,15 @@
     "injury": "Undisclosed",
     "status": "Day-to-Day",
     "comment": "D Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Zayne Parekh": {
     "team": "Calgary",
     "position": "D",
     "injury": "Upper Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Mitchell Chaffee": {
     "team": "N.Y. Islanders",
@@ -3685,7 +3685,7 @@
     "injury": "Lower Body",
     "status": "Expected to be out until at least Dec 30",
     "comment": "RW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Spencer Knight": {
     "team": "Chicago",
@@ -3693,7 +3693,7 @@
     "injury": "Illness",
     "status": "Expected to be out until at least Dec 27",
     "comment": "G Illness",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Tyler Seguin": {
     "team": "Dallas",
@@ -3701,7 +3701,7 @@
     "injury": "Lower Body",
     "status": "IR. Expected to be out until at least Jan 17",
     "comment": "C Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Mikko Rantanen": {
     "team": "Dallas",
@@ -3709,7 +3709,7 @@
     "injury": "Hand",
     "status": "IR. Expected to be out until at least Jan 17",
     "comment": "RW Hand",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Nils Lundkvist": {
     "team": "Dallas",
@@ -3723,9 +3723,9 @@
     "team": "Winnipeg",
     "position": "G",
     "injury": "Undisclosed",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "G Undisclosed",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Stuart Skinner": {
     "team": "Winnipeg",
@@ -3741,7 +3741,7 @@
     "injury": "Hand",
     "status": "IR. Expected to be out until at least Dec 28",
     "comment": "G Hand",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Beck Malenstyn": {
     "team": "Buffalo",
@@ -3755,17 +3755,17 @@
     "team": "Detroit",
     "position": "D",
     "injury": "Upper Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Ilya Sorokin": {
     "team": "N.Y. Islanders",
     "position": "G",
     "injury": "Lower Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "G Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Kyle Connor": {
     "team": "Winnipeg",
@@ -3781,15 +3781,15 @@
     "injury": "Personal",
     "status": "IR. Expected to be out until at least Dec 26",
     "comment": "D Personal",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Adam Fantilli": {
     "team": "Columbus",
     "position": "C",
     "injury": "Illness",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "C Illness",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Jason Robertson": {
     "team": "Dallas",
@@ -3797,7 +3797,7 @@
     "injury": "Lower Body",
     "status": "Day-to-Day",
     "comment": "LW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Michael Misa": {
     "team": "San Jose",
@@ -3805,15 +3805,15 @@
     "injury": "Upper Body",
     "status": "Day-to-Day",
     "comment": "C Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Ivar Stenberg": {
     "team": "San Jose",
     "position": "LW",
     "injury": "Lower Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "LW Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Ryker Evans": {
     "team": "Seattle",
@@ -3821,14 +3821,14 @@
     "injury": "Upper Body",
     "status": "Day-to-Day",
     "comment": "D Upper Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   },
   "Rasmus Andersson": {
     "team": "Vegas",
     "position": "D",
     "injury": "Lower Body",
-    "status": "Expected to be out until at least Dec 26",
+    "status": "Day-to-Day",
     "comment": "D Lower Body",
-    "updatedAt": "2026-12-23T11:00:45+00:00"
+    "updatedAt": "2026-12-23T14:00:31+00:00"
   }
 }
