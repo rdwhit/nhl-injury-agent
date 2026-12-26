@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-26T01:27:05+00:00",
+    "player": "Nicolas Daws",
+    "team": "Winnipeg",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Dec 28"
+  },
+  {
+    "ts": "2026-12-26T01:27:05+00:00",
+    "player": "Gabriel Vilardi",
+    "team": "Winnipeg",
+    "from": "Available",
+    "to": "IR. Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-26T01:27:05+00:00",
+    "player": "Tyrel Bauer",
+    "team": "Winnipeg",
+    "from": "IR. Expected to be out until at least Dec 26",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-23T19:12:21+00:00",
     "player": "Troy Terry",
     "team": "Anaheim",
@@ -6977,26 +6998,5 @@
     "team": "Vancouver",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 30"
-  },
-  {
-    "ts": "2026-12-07T00:28:09+00:00",
-    "player": "Zack Bolduc",
-    "team": "Montreal",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 14"
-  },
-  {
-    "ts": "2026-12-07T00:28:09+00:00",
-    "player": "Ivan Demidov",
-    "team": "Montreal",
-    "from": "Cleared",
-    "to": "Expected to be out until at least Dec 8"
-  },
-  {
-    "ts": "2026-12-07T00:28:09+00:00",
-    "player": "Warren Foegele",
-    "team": "Ottawa",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "Expected to be out until at least Jan 18"
   }
 ]
