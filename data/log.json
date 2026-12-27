@@ -1,5 +1,61 @@
 [
   {
+    "ts": "2026-12-27T05:00:32+00:00",
+    "player": "Jeremy Swayman",
+    "team": "Boston",
+    "from": "Expected to be out until at least Dec 27",
+    "to": "Expected to be out until at least Dec 30"
+  },
+  {
+    "ts": "2026-12-27T05:00:32+00:00",
+    "player": "Josh Norris",
+    "team": "Buffalo",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-27T05:00:32+00:00",
+    "player": "Zach Bogosian",
+    "team": "Minnesota",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-27T05:00:32+00:00",
+    "player": "Dylan Larkin",
+    "team": "Montreal",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-27T05:00:32+00:00",
+    "player": "Juraj Slafkovsky",
+    "team": "Montreal",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-27T05:00:32+00:00",
+    "player": "Mavrik Bourque",
+    "team": "Nashville",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-27T05:00:32+00:00",
+    "player": "Rasmus Andersson",
+    "team": "Vegas",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 28"
+  },
+  {
+    "ts": "2026-12-27T05:00:32+00:00",
+    "player": "Victor Olofsson",
+    "team": "Vegas",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 28"
+  },
+  {
     "ts": "2026-12-27T02:00:48+00:00",
     "player": "Jeremy Swayman",
     "team": "Boston",
@@ -6942,61 +6998,5 @@
     "team": "Washington",
     "from": "IR. Expected to be out until at least Dec 7",
     "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Bowen Byram",
-    "team": "Chicago",
-    "from": "IR. Expected to be out until at least Dec 20",
-    "to": "IR. Expected to be out until at least Dec 27"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Fedor Svechkov",
-    "team": "Colorado",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 8"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Lian Bichsel",
-    "team": "Dallas",
-    "from": "IR. Expected to be out until at least Dec 9",
-    "to": "IR. Expected to be out until at least Dec 27"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Matt Duchene",
-    "team": "Dallas",
-    "from": "IR. Expected to be out until at least Jan 12",
-    "to": "IR. Expected to be out until at least Dec 27"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Radek Faksa",
-    "team": "Dallas",
-    "from": "IR. Expected to be out until at least Dec 17",
-    "to": "IR. Expected to be out until at least Feb 8"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Michael Rasmussen",
-    "team": "Detroit",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 15"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Garnet Hathaway",
-    "team": "Florida",
-    "from": "Expected to be out until at least Dec 19",
-    "to": "Expected to be out until at least Dec 15"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Brett Pesce",
-    "team": "New Jersey",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 9"
   }
 ]
