@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-27T23:00:33+00:00",
+    "player": "Logan O'Connor",
+    "team": "Colorado",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-27T23:00:33+00:00",
+    "player": "Adam Fantilli",
+    "team": "Columbus",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 29"
+  },
+  {
+    "ts": "2026-12-27T23:00:33+00:00",
+    "player": "Shakir Mukhamadullin",
+    "team": "Edmonton",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 28"
+  },
+  {
+    "ts": "2026-12-27T23:00:33+00:00",
+    "player": "Mikey Anderson",
+    "team": "Los Angeles",
+    "from": "Available",
+    "to": "IR. Expected to be out until at least Jan 4"
+  },
+  {
     "ts": "2026-12-27T19:54:31+00:00",
     "player": "Josh Norris",
     "team": "Buffalo",
@@ -6970,33 +6998,5 @@
     "team": "San Jose",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 29"
-  },
-  {
-    "ts": "2026-12-08T20:00:31+00:00",
-    "player": "Quentin Musty",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jan 1"
-  },
-  {
-    "ts": "2026-12-08T20:00:31+00:00",
-    "player": "Logan Couture",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-12-08T20:00:31+00:00",
-    "player": "Cole McWard",
-    "team": "Toronto",
-    "from": "IR. Expected to be out until at least Dec 13",
-    "to": "IR. Expected to be out until at least Dec 9"
-  },
-  {
-    "ts": "2026-12-08T20:00:31+00:00",
-    "player": "Cade Webber",
-    "team": "Toronto",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 26"
   }
 ]
