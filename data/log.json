@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-27T06:12:39+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2026-12-27T06:12:39+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-27T06:12:39+00:00",
+    "player": "Quentin Musty",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jan 1"
+  },
+  {
+    "ts": "2026-12-27T06:12:39+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2026-12-27T06:12:39+00:00",
+    "player": "Arsh Bains",
+    "team": "Vancouver",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2026-12-27T06:12:39+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 30"
+  },
+  {
     "ts": "2026-12-27T05:00:32+00:00",
     "player": "Jeremy Swayman",
     "team": "Boston",
@@ -6956,47 +6998,5 @@
     "team": "San Jose",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Jan 1"
-  },
-  {
-    "ts": "2026-12-07T23:00:31+00:00",
-    "player": "Logan Couture",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-12-07T23:00:31+00:00",
-    "player": "Cade Webber",
-    "team": "Toronto",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 26"
-  },
-  {
-    "ts": "2026-12-07T23:00:31+00:00",
-    "player": "William Villeneuve",
-    "team": "Toronto",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 30"
-  },
-  {
-    "ts": "2026-12-07T23:00:31+00:00",
-    "player": "MacKenzie MacEachern",
-    "team": "Vancouver",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 30"
-  },
-  {
-    "ts": "2026-12-07T23:00:31+00:00",
-    "player": "Jakob Chychrun",
-    "team": "Washington",
-    "from": "IR. Expected to be out until at least Dec 7",
-    "to": "IR. Expected to be out until at least Dec 10"
-  },
-  {
-    "ts": "2026-12-07T23:00:31+00:00",
-    "player": "Rasmus Sandin",
-    "team": "Washington",
-    "from": "IR. Expected to be out until at least Dec 7",
-    "to": "Cleared"
   }
 ]
