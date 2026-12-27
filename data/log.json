@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-27T02:00:48+00:00",
+    "player": "Jeremy Swayman",
+    "team": "Boston",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 27"
+  },
+  {
+    "ts": "2026-12-27T02:00:48+00:00",
+    "player": "Will Borgen",
+    "team": "Boston",
+    "from": "Expected to be out until at least Dec 30",
+    "to": "IR. Expected to be out until at least Dec 30"
+  },
+  {
+    "ts": "2026-12-27T02:00:48+00:00",
+    "player": "Dmitri Voronkov",
+    "team": "Columbus",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Jan 2"
+  },
+  {
+    "ts": "2026-12-27T02:00:48+00:00",
+    "player": "Viktor Arvidsson",
+    "team": "Detroit",
+    "from": "Available",
+    "to": "Expected to be out until at least Dec 28"
+  },
+  {
+    "ts": "2026-12-27T02:00:48+00:00",
+    "player": "Sandis Vilmanis",
+    "team": "Florida",
+    "from": "Cleared",
+    "to": "Expected to be out until at least Dec 28"
+  },
+  {
+    "ts": "2026-12-27T02:00:48+00:00",
+    "player": "Evgeni Malkin",
+    "team": "Pittsburgh",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 29"
+  },
+  {
     "ts": "2026-12-26T23:00:32+00:00",
     "player": "Logan O'Connor",
     "team": "Colorado",
@@ -6956,47 +6998,5 @@
     "team": "New Jersey",
     "from": "Day-to-Day",
     "to": "Expected to be out until at least Dec 9"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Logan Stanley",
-    "team": "N.Y. Islanders",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 10"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Dan Vladar",
-    "team": "Philadelphia",
-    "from": "IR. Expected to be out until at least Dec 14",
-    "to": "IR. Expected to be out until at least Dec 29"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Dillon Dube",
-    "team": "St. Louis",
-    "from": "IR. Expected to be out until at least Dec 13",
-    "to": "IR. Expected to be out until at least Jan 2"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Tyler Tucker",
-    "team": "St. Louis",
-    "from": "IR. Expected to be out until at least Dec 12",
-    "to": "IR. Expected to be out until at least Dec 27"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Erik Cernak",
-    "team": "Tampa Bay",
-    "from": "IR. Expected to be out until at least Dec 7",
-    "to": "IR. Expected to be out until at least Dec 10"
-  },
-  {
-    "ts": "2026-12-07T20:00:27+00:00",
-    "player": "Anthony Cirelli",
-    "team": "Tampa Bay",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 10"
   }
 ]
