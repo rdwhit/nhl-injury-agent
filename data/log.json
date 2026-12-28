@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-28T01:26:17+00:00",
+    "player": "Dylan Larkin",
+    "team": "Montreal",
+    "from": "IR. Expected to be out until at least Jan 30",
+    "to": "IR. Expected to be out until at least Feb 13"
+  },
+  {
+    "ts": "2026-12-28T01:26:17+00:00",
+    "player": "Juraj Slafkovsky",
+    "team": "Montreal",
+    "from": "Expected to be out until at least Jan 23",
+    "to": "Expected to be out until at least Feb 13"
+  },
+  {
+    "ts": "2026-12-28T01:26:17+00:00",
+    "player": "Ilya Sorokin",
+    "team": "N.Y. Islanders",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 30"
+  },
+  {
+    "ts": "2026-12-28T01:26:17+00:00",
+    "player": "Cole Reinhardt",
+    "team": "Vancouver",
+    "from": "Expected to be out until at least Jan 16",
+    "to": "IR. Expected to be out until at least Jan 16"
+  },
+  {
     "ts": "2026-12-27T23:00:33+00:00",
     "player": "Logan O'Connor",
     "team": "Colorado",
@@ -6970,33 +6998,5 @@
     "team": "New Jersey",
     "from": "Day-to-Day",
     "to": "Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-08T20:00:31+00:00",
-    "player": "Eeli Tolvanen",
-    "team": "N.Y. Rangers",
-    "from": "Day-to-Day",
-    "to": "IR. Expected to be out until at least Dec 15"
-  },
-  {
-    "ts": "2026-12-08T20:00:31+00:00",
-    "player": "Aidan Thompson",
-    "team": "N.Y. Rangers",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 31"
-  },
-  {
-    "ts": "2026-12-08T20:00:31+00:00",
-    "player": "Artem Zub",
-    "team": "Ottawa",
-    "from": "Cleared",
-    "to": "Expected to be out until at least Dec 10"
-  },
-  {
-    "ts": "2026-12-08T20:00:31+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 29"
   }
 ]
