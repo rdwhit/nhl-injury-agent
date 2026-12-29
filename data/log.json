@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-29T23:48:59+00:00",
+    "player": "Michael Brandsegg-Nygard",
+    "team": "Detroit",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-29T23:00:31+00:00",
     "player": "Viktor Arvidsson",
     "team": "Detroit",
@@ -6991,12 +6998,5 @@
     "team": "Washington",
     "from": "IR. Expected to be out until at least Dec 10",
     "to": "IR. Expected to be out until at least Dec 15"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Artem Zub",
-    "team": "Ottawa",
-    "from": "Day-to-Day",
-    "to": "Cleared"
   }
 ]
