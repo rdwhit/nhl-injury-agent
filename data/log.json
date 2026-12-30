@@ -1,5 +1,54 @@
 [
   {
+    "ts": "2026-12-30T19:15:18+00:00",
+    "player": "Jack Quinn",
+    "team": "Buffalo",
+    "from": "Available",
+    "to": "Expected to be out until at least Jan 2"
+  },
+  {
+    "ts": "2026-12-30T19:15:18+00:00",
+    "player": "Shakir Mukhamadullin",
+    "team": "Edmonton",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Jan 5"
+  },
+  {
+    "ts": "2026-12-30T19:15:18+00:00",
+    "player": "Jason Zucker",
+    "team": "Buffalo",
+    "from": "IR. Expected to be out until at least Dec 30",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-30T19:15:18+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-30T19:15:18+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Dec 31",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-30T19:15:18+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-30T19:15:18+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Jan 30",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-30T14:00:34+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6949,54 +6998,5 @@
     "team": "Minnesota",
     "from": "Available",
     "to": "Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "David Reinbacher",
-    "team": "Montreal",
-    "from": "Available",
-    "to": "Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Evan Rodrigues",
-    "team": "New Jersey",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Ryan Pulock",
-    "team": "N.Y. Islanders",
-    "from": "Expected to be out until at least Dec 11",
-    "to": "Expected to be out until at least Dec 15"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Eeli Tolvanen",
-    "team": "N.Y. Rangers",
-    "from": "IR. Expected to be out until at least Dec 15",
-    "to": "IR. Expected to be out until at least Apr 1"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Aidan Thompson",
-    "team": "N.Y. Rangers",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 31"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 29"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Quentin Musty",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jan 1"
   }
 ]
