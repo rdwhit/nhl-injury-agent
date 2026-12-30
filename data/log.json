@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-30T14:00:34+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2026-12-30T14:00:34+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-30T14:00:34+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2026-12-30T14:00:34+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jan 30"
+  },
+  {
     "ts": "2026-12-30T06:56:52+00:00",
     "player": "Anton Silaev",
     "team": "New Jersey",
@@ -6970,33 +6998,5 @@
     "team": "San Jose",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Jan 1"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Logan Couture",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Mackie Samoskevich",
-    "team": "Seattle",
-    "from": "Day-to-Day",
-    "to": "IR. Expected to be out until at least Dec 22"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Oliver Ekman-Larsson",
-    "team": "Toronto",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Cade Webber",
-    "team": "Toronto",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 26"
   }
 ]
