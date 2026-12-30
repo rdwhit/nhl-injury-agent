@@ -1,5 +1,82 @@
 [
   {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "MacKenzie Blackwood",
+    "team": "Colorado",
+    "from": "Expected to be out until at least Jan 16",
+    "to": "IR. Expected to be out until at least Jan 16"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Ivan Demidov",
+    "team": "Montreal",
+    "from": "Expected to be out until at least Jan 30",
+    "to": "IR. Expected to be out until at least Jan 30"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Ross Colton",
+    "team": "Nashville",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Jan 1"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Michael Misa",
+    "team": "San Jose",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Jan 1"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Brandon Hagel",
+    "team": "Tampa Bay",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Victor Olofsson",
+    "team": "Vegas",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Rasmus Andersson",
+    "team": "Vegas",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Dec 31"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Dec 31",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-30T02:00:30+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Dec 30",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-29T23:48:59+00:00",
     "player": "Michael Brandsegg-Nygard",
     "team": "Detroit",
@@ -6921,82 +6998,5 @@
     "team": "Vancouver",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 30"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Alex Iafallo",
-    "team": "Winnipeg",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Mike Matheson",
-    "team": "Montreal",
-    "from": "IR. Expected to be out until at least Dec 10",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "Mika Zibanejad",
-    "team": "N.Y. Rangers",
-    "from": "IR. Expected to be out until at least Dec 11",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Tyson Kozak",
-    "team": "Buffalo",
-    "from": "IR. Expected to be out until at least Dec 10",
-    "to": "IR. Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Matt Grzelcyk",
-    "team": "Buffalo",
-    "from": "IR. Expected to be out until at least Dec 10",
-    "to": "IR. Expected to be out until at least Dec 20"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Garnet Hathaway",
-    "team": "Florida",
-    "from": "Expected to be out until at least Dec 15",
-    "to": "Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Lars Eller",
-    "team": "Florida",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Ryan Pulock",
-    "team": "N.Y. Islanders",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 11"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Sam O'Reilly",
-    "team": "Tampa Bay",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Jakob Chychrun",
-    "team": "Washington",
-    "from": "IR. Expected to be out until at least Dec 10",
-    "to": "IR. Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-10T17:00:29+00:00",
-    "player": "Jordan Kyrou",
-    "team": "Washington",
-    "from": "IR. Expected to be out until at least Dec 10",
-    "to": "IR. Expected to be out until at least Dec 15"
   }
 ]
