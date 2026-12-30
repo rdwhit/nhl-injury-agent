@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-30T06:56:52+00:00",
+    "player": "Anton Silaev",
+    "team": "New Jersey",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
     "ts": "2026-12-30T05:00:38+00:00",
     "player": "Logan O'Connor",
     "team": "Colorado",
@@ -6991,12 +6998,5 @@
     "team": "Toronto",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 26"
-  },
-  {
-    "ts": "2026-12-10T18:41:24+00:00",
-    "player": "William Villeneuve",
-    "team": "Toronto",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 30"
   }
 ]
