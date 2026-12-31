@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-31T17:00:27+00:00",
+    "player": "Ryan Pulock",
+    "team": "N.Y. Islanders",
+    "from": "Expected to be out until at least Jan 13",
+    "to": "IR. Expected to be out until at least Jan 13"
+  },
+  {
+    "ts": "2026-12-31T17:00:27+00:00",
+    "player": "Ben Hutton",
+    "team": "N.Y. Islanders",
+    "from": "Day-to-Day",
+    "to": "IR. Expected to be out until at least Jan 7"
+  },
+  {
+    "ts": "2026-12-31T17:00:27+00:00",
+    "player": "Samuel Girard",
+    "team": "Pittsburgh",
+    "from": "IR. Expected to be out until at least Jan 3",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-31T14:00:33+00:00",
     "player": "Jack Quinn",
     "team": "Buffalo",
@@ -6977,26 +6998,5 @@
     "team": "Toronto",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 26"
-  },
-  {
-    "ts": "2026-12-11T17:00:27+00:00",
-    "player": "Jake DeBrusk",
-    "team": "Vancouver",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-11T17:00:27+00:00",
-    "player": "MacKenzie MacEachern",
-    "team": "Vancouver",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 30"
-  },
-  {
-    "ts": "2026-12-11T17:00:27+00:00",
-    "player": "Alex Iafallo",
-    "team": "Winnipeg",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "Day-to-Day"
   }
 ]
