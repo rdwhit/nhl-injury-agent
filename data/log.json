@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-31T23:00:25+00:00",
+    "player": "Yaroslav Askarov",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jan 9",
+    "to": "IR. Expected to be out until at least Jan 1"
+  },
+  {
+    "ts": "2026-12-31T23:00:25+00:00",
+    "player": "Rasmus Andersson",
+    "team": "Vegas",
+    "from": "Day-to-Day",
+    "to": "Expected to be out until at least Jan 2"
+  },
+  {
+    "ts": "2026-12-31T23:00:25+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-31T23:00:25+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Jan 17",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-31T23:00:25+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-31T23:00:25+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Jan 30",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-31T20:00:31+00:00",
     "player": "Will Borgen",
     "team": "Boston",
@@ -6956,47 +6998,5 @@
     "team": "New Jersey",
     "from": "IR. Expected to be out until at least Dec 12",
     "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T20:00:24+00:00",
-    "player": "Amadeus Lombardi",
-    "team": "New Jersey",
-    "from": "IR. Expected to be out until at least Dec 12",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T17:00:27+00:00",
-    "player": "Will Borgen",
-    "team": "Boston",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-11T17:00:27+00:00",
-    "player": "Tanner Jeannot",
-    "team": "Boston",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-11T17:00:27+00:00",
-    "player": "Josh Norris",
-    "team": "Buffalo",
-    "from": "Expected to be out until at least Dec 12",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-11T17:00:27+00:00",
-    "player": "Ryan Ellis",
-    "team": "Chicago",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-12-11T17:00:27+00:00",
-    "player": "Mathieu Olivier",
-    "team": "Columbus",
-    "from": "IR. Expected to be out until at least Dec 13",
-    "to": "IR. Expected to be out until at least Dec 22"
   }
 ]
