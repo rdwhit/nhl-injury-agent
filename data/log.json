@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2027-01-01T17:37:52+00:00",
+    "player": "Sam Montembeault",
+    "team": "Detroit",
+    "from": "IR. Expected to be out until at least Jan 2",
+    "to": "Cleared"
+  },
+  {
     "ts": "2027-01-01T17:00:27+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6990,13 +6997,6 @@
     "player": "Ryan Ellis",
     "team": "Chicago",
     "from": "IR. Expected to be out until at least Jul 1",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Aidan Thompson",
-    "team": "N.Y. Rangers",
-    "from": "IR. Expected to be out until at least Dec 31",
     "to": "Cleared"
   }
 ]
