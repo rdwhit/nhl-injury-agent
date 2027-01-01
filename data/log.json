@@ -1,5 +1,89 @@
 [
   {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Devin Cooley",
+    "team": "Calgary",
+    "from": "Expected to be out until at least Jan 2",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Arttu Hyry",
+    "team": "Dallas",
+    "from": "Expected to be out until at least Jan 2",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Ryan O'Reilly",
+    "team": "Nashville",
+    "from": "Available",
+    "to": "Expected to be out until at least Jan 2"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Brandon Hagel",
+    "team": "Tampa Bay",
+    "from": "Expected to be out until at least Jan 2",
+    "to": "Expected to be out until at least Jan 5"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Victor Olofsson",
+    "team": "Vegas",
+    "from": "Expected to be out until at least Jan 2",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Rasmus Andersson",
+    "team": "Vegas",
+    "from": "Expected to be out until at least Jan 2",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Jan 17",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Jan 30",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Patrick Kane",
+    "team": "Chicago",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T20:00:26+00:00",
+    "player": "Ross Colton",
+    "team": "Nashville",
+    "from": "Day-to-Day",
+    "to": "Cleared"
+  },
+  {
     "ts": "2027-01-01T17:37:52+00:00",
     "player": "Sam Montembeault",
     "team": "Detroit",
@@ -6914,89 +6998,5 @@
     "team": "San Jose",
     "from": "Cleared",
     "to": "IR. Expected to be out until at least Dec 29"
-  },
-  {
-    "ts": "2026-12-12T02:00:29+00:00",
-    "player": "Quentin Musty",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jan 1"
-  },
-  {
-    "ts": "2026-12-12T02:00:29+00:00",
-    "player": "Logan Couture",
-    "team": "San Jose",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Jul 1"
-  },
-  {
-    "ts": "2026-12-12T02:00:29+00:00",
-    "player": "Tyler Tucker",
-    "team": "St. Louis",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 27"
-  },
-  {
-    "ts": "2026-12-12T02:00:29+00:00",
-    "player": "Cade Webber",
-    "team": "Toronto",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 26"
-  },
-  {
-    "ts": "2026-12-12T02:00:29+00:00",
-    "player": "MacKenzie MacEachern",
-    "team": "Vancouver",
-    "from": "Cleared",
-    "to": "IR. Expected to be out until at least Dec 30"
-  },
-  {
-    "ts": "2026-12-12T02:00:29+00:00",
-    "player": "Erik Gustafsson",
-    "team": "Los Angeles",
-    "from": "IR. Expected to be out until at least Dec 20",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-12T02:00:29+00:00",
-    "player": "Philipp Grubauer",
-    "team": "Seattle",
-    "from": "IR. Expected to be out until at least Dec 20",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Nikolaj Ehlers",
-    "team": "Carolina",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 13"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Porter Martone",
-    "team": "Philadelphia",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 14"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Jordan Kyrou",
-    "team": "Washington",
-    "from": "IR. Expected to be out until at least Dec 15",
-    "to": "IR. Expected to be out until at least Dec 12"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Tyler Tucker",
-    "team": "St. Louis",
-    "from": "IR. Expected to be out until at least Dec 27",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Ryan Ellis",
-    "team": "Chicago",
-    "from": "IR. Expected to be out until at least Jul 1",
-    "to": "Cleared"
   }
 ]
