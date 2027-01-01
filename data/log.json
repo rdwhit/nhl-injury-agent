@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2027-01-01T05:00:27+00:00",
+    "player": "Adam Klapka",
+    "team": "Calgary",
+    "from": "Available",
+    "to": "Day-to-Day"
+  },
+  {
+    "ts": "2027-01-01T05:00:27+00:00",
+    "player": "Mikko Rantanen",
+    "team": "Dallas",
+    "from": "IR. Expected to be out until at least Feb 8",
+    "to": "IR. Expected to be out until at least Feb 23"
+  },
+  {
+    "ts": "2027-01-01T05:00:27+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T05:00:27+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "IR. Expected to be out until at least Jan 17",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T05:00:27+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jul 1",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T05:00:27+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "IR. Expected to be out until at least Jan 30",
+    "to": "Cleared"
+  },
+  {
     "ts": "2027-01-01T02:00:26+00:00",
     "player": "Ryan Ellis",
     "team": "Chicago",
@@ -6954,48 +6996,6 @@
     "ts": "2026-12-11T20:00:24+00:00",
     "player": "Tyler Bertuzzi",
     "team": "Chicago",
-    "from": "Cleared",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-11T20:00:24+00:00",
-    "player": "Nick Foligno",
-    "team": "Minnesota",
-    "from": "Cleared",
-    "to": "Expected to be out until at least Dec 15"
-  },
-  {
-    "ts": "2026-12-11T20:00:24+00:00",
-    "player": "Alexandre Texier",
-    "team": "Montreal",
-    "from": "Cleared",
-    "to": "Day-to-Day"
-  },
-  {
-    "ts": "2026-12-11T20:00:24+00:00",
-    "player": "Ivan Demidov",
-    "team": "Montreal",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 14"
-  },
-  {
-    "ts": "2026-12-11T20:00:24+00:00",
-    "player": "Kaiden Guhle",
-    "team": "Montreal",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 14"
-  },
-  {
-    "ts": "2026-12-11T20:00:24+00:00",
-    "player": "Evan Rodrigues",
-    "team": "New Jersey",
-    "from": "Day-to-Day",
-    "to": "Expected to be out until at least Dec 15"
-  },
-  {
-    "ts": "2026-12-11T20:00:24+00:00",
-    "player": "Trevor van Riemsdyk",
-    "team": "Pittsburgh",
     "from": "Cleared",
     "to": "Day-to-Day"
   }
