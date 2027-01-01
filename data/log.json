@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2027-01-01T17:00:27+00:00",
+    "player": "Ryan Ellis",
+    "team": "Chicago",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2027-01-01T17:00:27+00:00",
+    "player": "Aidan Thompson",
+    "team": "N.Y. Rangers",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jan 17"
+  },
+  {
+    "ts": "2027-01-01T17:00:27+00:00",
+    "player": "Blake Lizotte",
+    "team": "Pittsburgh",
+    "from": "IR. Expected to be out until at least Jan 1",
+    "to": "IR. Expected to be out until at least Jan 9"
+  },
+  {
+    "ts": "2027-01-01T17:00:27+00:00",
+    "player": "Yaroslav Askarov",
+    "team": "San Jose",
+    "from": "IR. Expected to be out until at least Jan 1",
+    "to": "IR. Expected to be out until at least Jan 2"
+  },
+  {
+    "ts": "2027-01-01T17:00:27+00:00",
+    "player": "Logan Couture",
+    "team": "San Jose",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jul 1"
+  },
+  {
+    "ts": "2027-01-01T17:00:27+00:00",
+    "player": "MacKenzie MacEachern",
+    "team": "Vancouver",
+    "from": "Cleared",
+    "to": "IR. Expected to be out until at least Jan 30"
+  },
+  {
     "ts": "2027-01-01T07:23:53+00:00",
     "player": "Jake Oettinger",
     "team": "Dallas",
@@ -6955,48 +6997,6 @@
     "player": "Aidan Thompson",
     "team": "N.Y. Rangers",
     "from": "IR. Expected to be out until at least Dec 31",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Quentin Musty",
-    "team": "San Jose",
-    "from": "IR. Expected to be out until at least Jan 1",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Kyle Keyser",
-    "team": "San Jose",
-    "from": "IR. Expected to be out until at least Dec 29",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Logan Couture",
-    "team": "San Jose",
-    "from": "IR. Expected to be out until at least Jul 1",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Cade Webber",
-    "team": "Toronto",
-    "from": "IR. Expected to be out until at least Dec 26",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "MacKenzie MacEachern",
-    "team": "Vancouver",
-    "from": "IR. Expected to be out until at least Dec 30",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T23:00:27+00:00",
-    "player": "Gavin McKenna",
-    "team": "Toronto",
-    "from": "IR. Expected to be out until at least Dec 12",
     "to": "Cleared"
   }
 ]
