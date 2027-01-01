@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2027-01-01T07:23:53+00:00",
+    "player": "Jake Oettinger",
+    "team": "Dallas",
+    "from": "Cleared",
+    "to": "Day-to-Day"
+  },
+  {
     "ts": "2027-01-01T05:00:27+00:00",
     "player": "Adam Klapka",
     "team": "Calgary",
@@ -6991,12 +6998,5 @@
     "team": "Toronto",
     "from": "IR. Expected to be out until at least Dec 12",
     "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-11T20:00:24+00:00",
-    "player": "Tyler Bertuzzi",
-    "team": "Chicago",
-    "from": "Cleared",
-    "to": "Day-to-Day"
   }
 ]
